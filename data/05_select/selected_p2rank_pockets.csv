@@ -1,0 +1,93 @@
+﻿uniprot,best_pdb,best_chain,coverage,resolution,pdb,uniprot_list,chains_in_best_pdb_csv,site_id,description,n_residues,p2rank_score,p2rank_prob,chains_in_site,total_score
+O15264,8x23,A,0.964,1.5,8x23,,,PR1,P2Rank predicted pocket rank=1 (score=18.74) (prob=0.829),23.0,18.74,0.829,{'A'},113.13999999999999
+O43353,8aza,A,0.587,3.15,8aza,,,PR1,P2Rank predicted pocket rank=1 (score=28.79) (prob=0.927),48.0,28.79,0.927,"{'A', 'B'}",145.49
+O60674,4z32,A,0.429,3.04,4z32,,,PR10,P2Rank predicted pocket rank=10 (score=22.27) (prob=0.879),30.0,22.27,0.879,{'A'},125.17
+O60760,7jr8,A,1.0,1.13,7jr8,,,PR1,P2Rank predicted pocket rank=1 (score=43.96) (prob=0.971),37.0,43.96,0.971,"{'A', 'B'}",159.56
+O75530,8vmi,A,1.0,3.1,8vmi,,,PR2,P2Rank predicted pocket rank=2 (score=30.94) (prob=0.937),30.0,30.94,0.937,"{'C', 'A'}",139.64
+O75533,7q4o,A,1.0,2.1,7q4o,,,PR2,P2Rank predicted pocket rank=2 (score=17.17) (prob=0.797),21.0,17.17,0.797,"{'A', 'G'}",107.37
+O96013,5upl,A,0.719,3.003,5upl,,,PR1,P2Rank predicted pocket rank=1 (score=10.12) (prob=0.544),23.0,10.12,0.544,{'A'},76.02000000000001
+O96028,7cro,I,0.516,3.75,7cro,,,PR1,P2Rank predicted pocket rank=1 (score=13.43) (prob=0.686),24.0,13.43,0.686,"{'I', 'M'}",94.03
+P00533,7syd,A,1.0,3.1,7syd,,,PR2,P2Rank predicted pocket rank=2 (score=13.3) (prob=0.681),30.0,13.3,0.681,"{'C', 'A'}",96.4
+P01116,7vvb,A,1.0,1.7,7vvb,,,PR1,P2Rank predicted pocket rank=1 (score=13.03) (prob=0.672),22.0,13.03,0.672,{'A'},91.23
+P03436,6bkm,B,0.316,2.2,6bkm,,,PR1,P2Rank predicted pocket rank=1 (score=10.92) (prob=0.586),18.0,10.92,0.586,"{'B', 'E', 'F', 'C', 'A', 'D'}",78.52
+P04629,7n3t,A,0.454,1.84,7n3t,,,PR1,P2Rank predicted pocket rank=1 (score=24.58) (prob=0.9),24.0,24.58,0.9,"{'C', 'A', 'B'}",126.58
+P07195,8s88,A,1.0,2.07,8s88,,,PR1,P2Rank predicted pocket rank=1 (score=39.35) (prob=0.962),40.0,39.35,0.962,"{'H', 'A', 'G', 'B'}",155.55
+P07437,7ttt,A,1.0,2.9,7ttt,,,PR10,P2Rank predicted pocket rank=10 (score=19.36) (prob=0.838),27.0,19.36,0.838,{'A'},116.66
+P07900,7krj,A,1.0,2.56,7krj,,,PR2,P2Rank predicted pocket rank=2 (score=25.16) (prob=0.904),34.0,25.16,0.904,{'A'},132.56
+P08581,7mo9,E,1.0,4.0,7mo9,,,PR2,P2Rank predicted pocket rank=2 (score=7.2) (prob=0.375),17.0,7.2,0.375,{'E'},53.2
+P0DTD1,8yb5,A,0.274,4.2,8yb5,,,PR1,P2Rank predicted pocket rank=1 (score=8.46) (prob=0.451),18.0,8.46,0.451,"{'C', 'A'}",62.56
+P10415,5jsn,A,0.866,2.1,5jsn,,,PR3,P2Rank predicted pocket rank=3 (score=2.36) (prob=0.062),10.0,2.36,0.062,{'A'},13.56
+P10636,9pgo,A,1.0,2.29,9pgo,,,PR1,P2Rank predicted pocket rank=1 (score=24.03) (prob=0.895),23.0,24.03,0.895,"{'B', 'E', 'F', 'C', 'A', 'D'}",125.03
+P11362,8jqi,B,1.0,4.1,8jqi,,,PR4,P2Rank predicted pocket rank=4 (score=9.36) (prob=0.503),19.0,9.36,0.503,{'B'},69.16
+P11474,3d24,A,0.548,2.11,3d24,,,PR1,P2Rank predicted pocket rank=1 (score=5.03) (prob=0.229),18.0,5.03,0.229,{'A'},36.93000000000001
+P11802,3g33,A,1.0,3.0,3g33,,,PR2,P2Rank predicted pocket rank=2 (score=6.41) (prob=0.323),16.0,6.41,0.323,{'A'},46.71000000000001
+P14174,9jit,A,1.0,1.08,9jit,,,PR1,P2Rank predicted pocket rank=1 (score=72.87) (prob=0.992),46.0,72.87,0.992,"{'C', 'A', 'B'}",195.07
+P14625,9n9j,y3,1.0,3.2,9n9j,,,PR1,P2Rank predicted pocket rank=1 (score=37.19) (prob=0.957),38.0,37.19,0.957,"{'y3', 'I'}",151.89
+P14679,7rk7,C,0.018,2.54,7rk7,,,PR2,P2Rank predicted pocket rank=2 (score=4.93) (prob=0.222),16.0,4.93,0.222,"{'C', 'A', 'D'}",35.129999999999995
+P15056,8vys,A,1.0,3.06,8vys,,,PR1,P2Rank predicted pocket rank=1 (score=25.4) (prob=0.906),25.0,25.4,0.906,{'A'},128.5
+P16591,2kk6,A,0.128,,2kk6,,,PR1,P2Rank predicted pocket rank=1 (score=1.39) (prob=0.017),7.0,1.39,0.017,{'A'},6.59
+P17706,7f5n,A,0.757,1.93,7f5n,,,PR1,P2Rank predicted pocket rank=1 (score=16.98) (prob=0.792),27.0,16.98,0.792,"{'C', 'A'}",109.68
+P18031,1a5y,A,0.759,2.5,1a5y,,,PR1,P2Rank predicted pocket rank=1 (score=5.31) (prob=0.25),10.0,5.31,0.25,{'A'},35.31
+P22736,2qw4,A,0.421,2.8,2qw4,,,PR3,P2Rank predicted pocket rank=3 (score=4.12) (prob=0.166),10.0,4.12,0.166,{'A'},25.720000000000002
+P23458,5l04,A,0.474,2.1,5l04,,,PR1,P2Rank predicted pocket rank=1 (score=29.57) (prob=0.932),39.0,29.57,0.932,{'A'},142.27
+P30291,8bju,A,0.441,1.53,8bju,,,PR1,P2Rank predicted pocket rank=1 (score=36.47) (prob=0.956),38.0,36.47,0.956,{'A'},151.07
+P31749,7nh5,A,0.927,1.9,7nh5,,,PR1,P2Rank predicted pocket rank=1 (score=25.86) (prob=0.909),45.0,25.86,0.909,{'A'},139.26
+P31751,8q61,A,1.0,2.32,8q61,,,PR1,P2Rank predicted pocket rank=1 (score=13.52) (prob=0.689),20.0,13.52,0.689,{'A'},92.41999999999999
+P35348,7ym8,A,0.723,2.92,7ym8,,,PR1,P2Rank predicted pocket rank=1 (score=31.84) (prob=0.941),25.0,31.84,0.941,{'A'},138.44
+P35968,3v2a,R,0.557,3.204,3v2a,,,PR1,P2Rank predicted pocket rank=1 (score=4.19) (prob=0.171),13.0,4.19,0.171,"{'R', 'A'}",27.790000000000003
+P36888,7qdp,E,0.533,3.691,7qdp,,,PR2,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),16.0,11.67,0.62,"{'E', 'A'}",81.67
+P36969,9j6l,A,0.873,,9j6l,,,PR1,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.133),10.0,3.57,0.133,{'A'},21.87
+P37268,3vj8,A,0.815,1.52,3vj8,,,PR1,P2Rank predicted pocket rank=1 (score=34.46) (prob=0.95),36.0,34.46,0.95,{'A'},147.46
+P37840,9euu,A,1.0,1.93,9euu,,,PR1,P2Rank predicted pocket rank=1 (score=69.89) (prob=0.991),60.0,69.89,0.991,"{'J', 'L', 'I', 'E', 'K', 'C', 'A', 'G', 'M'}",198.99
+P40337,8qvu,B,1.0,2.24,8qvu,,,PR1,P2Rank predicted pocket rank=1 (score=18.82) (prob=0.831),27.0,18.82,0.831,"{'A', 'B'}",115.41999999999999
+P40763,6tlc,A,0.774,2.9,6tlc,,,PR1,P2Rank predicted pocket rank=1 (score=3.3) (prob=0.116),12.0,3.3,0.116,{'A'},20.900000000000002
+P42229,7ubt,A,0.718,2.352,7ubt,,,PR1,P2Rank predicted pocket rank=1 (score=6.41) (prob=0.323),17.0,6.41,0.323,{'A'},47.21000000000001
+P42345,8era,A,1.0,2.86,8era,,,PR1,P2Rank predicted pocket rank=1 (score=16.04) (prob=0.769),21.0,16.04,0.769,"{'A', 'B'}",103.44
+P43490,8dsc,A,1.0,1.321,8dsc,,,PR1,P2Rank predicted pocket rank=1 (score=85.17) (prob=0.995),58.0,85.17,0.995,"{'A', 'B'}",213.67000000000002
+P49336,8tq2,A,1.0,3.8,8tq2,,,PR1,P2Rank predicted pocket rank=1 (score=13.75) (prob=0.698),22.0,13.75,0.698,{'A'},94.55
+P49840,7sxf,A,0.712,1.94,7sxf,,,PR1,P2Rank predicted pocket rank=1 (score=11.56) (prob=0.616),16.0,11.56,0.616,{'A'},81.16
+P50750,4ec9,A,0.997,3.21,4ec9,,,PR1,P2Rank predicted pocket rank=1 (score=9.52) (prob=0.512),18.0,9.52,0.512,{'A'},69.72
+P51531,9ayq,A,0.405,2.9,9ayq,,,PR2,P2Rank predicted pocket rank=2 (score=20.36) (prob=0.854),29.0,20.36,0.854,{'A'},120.25999999999999
+P51692,6mbz,A,0.722,3.21,6mbz,,,PR2,P2Rank predicted pocket rank=2 (score=3.97) (prob=0.157),13.0,3.97,0.157,{'A'},26.169999999999998
+P62937,9e3s,C,1.0,1.08,9e3s,,,PR1,P2Rank predicted pocket rank=1 (score=29.92) (prob=0.933),33.0,29.92,0.933,"{'C', 'B'}",139.72000000000003
+P62942,8x6p,A,1.0,1.05,8x6p,,,PR1,P2Rank predicted pocket rank=1 (score=7.12) (prob=0.37),15.0,7.12,0.37,{'A'},51.62
+P98170,1i4o,C,0.284,2.4,1i4o,,,PR2,P2Rank predicted pocket rank=2 (score=3.21) (prob=0.11),10.0,3.21,0.11,"{'C', 'A'}",19.21
+Q00987,8bgu,F,1.0,4.1,8bgu,,,PR6,P2Rank predicted pocket rank=6 (score=1.21) (prob=0.011),13.0,1.21,0.011,"{'B', 'F'}",8.809999999999999
+Q02750,9ay7,B,1.0,2.41,9ay7,,,PR1,P2Rank predicted pocket rank=1 (score=25.74) (prob=0.908),33.0,25.74,0.908,"{'A', 'B'}",133.04
+Q03111,8pji,A,0.265,1.7,8pji,,,PR1,P2Rank predicted pocket rank=1 (score=2.13) (prob=0.049),8.0,2.13,0.049,{'A'},11.030000000000001
+Q05397,4ny0,A,0.356,2.8,4ny0,,,PR1,P2Rank predicted pocket rank=1 (score=7.47) (prob=0.392),18.0,7.47,0.392,"{'A', 'D'}",55.67
+Q07817,8fy0,D,0.91,2.94,8fy0,,,PR1,P2Rank predicted pocket rank=1 (score=10.45) (prob=0.562),12.0,10.45,0.562,{'D'},72.65
+Q07820,5jsb,A,0.511,2.74,5jsb,,,PR2,P2Rank predicted pocket rank=2 (score=11.65) (prob=0.62),21.0,11.65,0.62,"{'H', 'A', 'G'}",84.15
+Q07889,3ksy,A,0.787,3.178,3ksy,,,PR1,P2Rank predicted pocket rank=1 (score=16.27) (prob=0.775),22.0,16.27,0.775,{'A'},104.77
+Q08881,9nwx,A,0.431,1.348,9nwx,,,PR1,P2Rank predicted pocket rank=1 (score=35.25) (prob=0.952),33.0,35.25,0.952,{'A'},146.95
+Q09472,8hag,K,0.327,3.2,8hag,,,PR1,P2Rank predicted pocket rank=1 (score=18.48) (prob=0.823),26.0,18.48,0.823,{'K'},113.78
+Q12834,9i69,A,1.0,1.463,9i69,,,PR1,P2Rank predicted pocket rank=1 (score=16.39) (prob=0.778),36.0,16.39,0.778,{'A'},112.19
+Q13153,3q52,A,0.547,1.801,3q52,,,PR1,P2Rank predicted pocket rank=1 (score=10.33) (prob=0.555),19.0,10.33,0.555,{'A'},75.33000000000001
+Q13177,9m41,A,1.0,3.02,9m41,,,PR2,P2Rank predicted pocket rank=2 (score=5.76) (prob=0.28),9.0,5.76,0.28,{'A'},38.260000000000005
+Q14145,6wcq,C,1.0,8.5,6wcq,,,PR1,P2Rank predicted pocket rank=1 (score=39.23) (prob=0.961),39.0,39.23,0.961,"{'C', 'B'}",154.82999999999998
+Q14289,4eku,A,0.386,3.25,4eku,,,PR1,P2Rank predicted pocket rank=1 (score=10.38) (prob=0.557),14.0,10.38,0.557,{'A'},73.08
+Q15022,8vmi,L,1.0,3.1,8vmi,,,PR5,P2Rank predicted pocket rank=5 (score=11.72) (prob=0.622),22.0,11.72,0.622,"{'L', 'T', 'N'}",84.92
+Q15059,2yw5,A,0.18,,2yw5,,,PR1,P2Rank predicted pocket rank=1 (score=11.17) (prob=0.599),14.0,11.17,0.599,{'A'},78.07
+Q16539,3oef,X,1.0,1.6,3oef,,,PR1,P2Rank predicted pocket rank=1 (score=16.58) (prob=0.781),23.0,16.58,0.781,{'X'},106.18
+Q5S007,8tze,A,1.0,2.9,8tze,,,PR1,P2Rank predicted pocket rank=1 (score=14.11) (prob=0.712),20.0,14.11,0.712,{'A'},95.31
+Q86U86,7y8r,U,0.937,4.4,7y8r,,,PR26,P2Rank predicted pocket rank=26 (score=6.66) (prob=0.338),10.0,6.66,0.338,"{'O', 'U', 'L', 'V', 'N'}",45.46000000000001
+Q86WV6,8ywb,A,1.0,2.49,8ywb,,,PR1,P2Rank predicted pocket rank=1 (score=2.51) (prob=0.07),10.0,2.51,0.07,"{'A', 'B', 'D'}",14.510000000000002
+Q8N4E7,7o63,A,0.752,1.16,7o63,,,PR1,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.132),9.0,3.57,0.132,{'A'},21.27
+Q8NB16,6lk5,A,1.0,2.5,6lk5,,,PR1,P2Rank predicted pocket rank=1 (score=8.41) (prob=0.449),19.0,8.41,0.449,{'A'},62.81
+Q8TBX8,2gk9,A,0.926,2.8,2gk9,,,PR3,P2Rank predicted pocket rank=3 (score=9.98) (prob=0.537),23.0,9.98,0.537,{'A'},75.18
+Q92769,7zzp,A,1.0,1.52,7zzp,,,PR1,P2Rank predicted pocket rank=1 (score=18.45) (prob=0.823),27.0,18.45,0.823,"{'A', 'B'}",114.25
+Q92793,8han,K,0.324,4.2,8han,,,PR1,P2Rank predicted pocket rank=1 (score=16.42) (prob=0.778),25.0,16.42,0.778,{'K'},106.72
+Q93009,9k2w,A,1.0,3.54,9k2w,,,PR2,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),27.0,11.67,0.62,"{'A', 'B'}",87.17
+Q96SW2,8tnq,B,1.0,2.41,8tnq,,,PR2,P2Rank predicted pocket rank=2 (score=17.67) (prob=0.806),33.0,17.67,0.806,"{'A', 'B'}",114.77000000000001
+Q9BXF3,8ru1,A,0.077,1.66,8ru1,,,PR1,P2Rank predicted pocket rank=1 (score=18.21) (prob=0.817),29.0,18.21,0.817,"{'C', 'A', 'D'}",114.41
+Q9BZ95,7crq,I,0.527,3.15,7crq,,,PR3,P2Rank predicted pocket rank=3 (score=7.3) (prob=0.381),21.0,7.3,0.381,"{'I', 'M'}",55.9
+Q9NPI1,7vdv,T,1.0,3.4,7vdv,,,PR2,P2Rank predicted pocket rank=2 (score=18.57) (prob=0.825),34.0,18.57,0.825,"{'Y', 'T', 'Q', 'A', 'Z'}",118.07
+Q9NTG7,8bbk,A,1.0,3.27,8bbk,,,PR6,P2Rank predicted pocket rank=6 (score=9.54) (prob=0.513),18.0,9.54,0.513,"{'A', 'G'}",69.84
+Q9NWZ3,8dks,A,1.0,2.45,8dks,,,PR1,P2Rank predicted pocket rank=1 (score=16.26) (prob=0.775),26.0,16.26,0.775,"{'A', 'B'}",106.76
+Q9NXF7,8g46,B,1.0,2.2,8g46,,,PR1,P2Rank predicted pocket rank=1 (score=19.62) (prob=0.842),26.0,19.62,0.842,"{'C', 'B'}",116.82000000000001
+Q9UBN7,5edu,A,0.294,2.79,5edu,,,PR2,P2Rank predicted pocket rank=2 (score=28.22) (prob=0.924),23.0,28.22,0.924,{'A'},132.12
+Q9UGN5,6x0l,P,0.978,3.9,6x0l,,,PR1,P2Rank predicted pocket rank=1 (score=41.31) (prob=0.966),58.0,41.31,0.966,"{'O', 'P'}",166.91
+Q9UK73,8wqf,F,1.0,3.27,8wqf,,,PR7,P2Rank predicted pocket rank=7 (score=7.58) (prob=0.4),23.0,7.58,0.4,"{'A', 'G', 'F'}",59.08
+Q9UM73,7nx3,A,0.239,2.81,7nx3,,,PR2,P2Rank predicted pocket rank=2 (score=7.18) (prob=0.373),13.0,7.18,0.373,"{'C', 'A'}",50.98
+Q9Y2I7,7k2v,A,0.208,6.6,7k2v,,,PR1,P2Rank predicted pocket rank=1 (score=39.1) (prob=0.961),51.0,39.1,0.961,{'A'},160.7
+Q9Y4B6,7v7c,A,1.0,3.7,7v7c,,,PR8,P2Rank predicted pocket rank=8 (score=14.96) (prob=0.74),27.0,14.96,0.74,"{'C', 'A'}",102.46000000000001

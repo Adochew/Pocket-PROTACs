@@ -1,0 +1,38 @@
+{
+  "row_raw": {
+    "Compound ID": "SJ46421",
+    "Uniprot": "O60885",
+    "Target": "BRD4",
+    "E3 ligase": "KLHDC2",
+    "Smiles": "O=C(O)CNC(CC1=CSC(C2=CC=C3C=CC=C(OCCN4CCN(C(C[C@H]5C6=NN=C(C)N6C7=C(C(C)=C(C)S7)C(C8=CC=C(Cl)C=C8)=N5)=O)CC4)C3=C2)=N1)=O",
+    "E3 ligase Uniprot": "Q9Y2U9",
+    "_props_ok": true,
+    "Molecular Weight": 837.428,
+    "Exact Mass": 836.2329860920001,
+    "XLogP3": 6.432860000000007,
+    "Heavy Atom Count": 58,
+    "Ring Count": 8,
+    "Hydrogen Bond Acceptor Count": 12,
+    "Hydrogen Bond Donor Count": 2,
+    "Rotatable Bond Count": 12,
+    "Topological Polar Surface Area": 155.14
+  },
+  "meta": {
+    "case_id": "SJ46421_O60885_Q9Y2U9_71daa237dafc",
+    "compound_id": "SJ46421",
+    "target_uniprot": "O60885",
+    "e3_uniprot": "Q9Y2U9",
+    "target_name": "BRD4",
+    "e3_name": "KLHDC2",
+    "smiles": "O=C(O)CNC(CC1=CSC(C2=CC=C3C=CC=C(OCCN4CCN(C(C[C@H]5C6=NN=C(C)N6C7=C(C(C)=C(C)S7)C(C8=CC=C(Cl)C=C8)=N5)=O)CC4)C3=C2)=N1)=O",
+    "Lp": 1362,
+    "Le": 66,
+    "props_dim": 9,
+    "K": 5,
+    "seed_conformer": 57142,
+    "target_pt_path": "D:\\Adochew Project\\pythonProject\\PROTAC-STAN\\MyProtac\\data_case\\input\\residue_embeddings\\O60885_7rn2_A_PR1.pt",
+    "e3_pt_path": "D:\\Adochew Project\\pythonProject\\PROTAC-STAN\\MyProtac\\data_case\\input\\residue_embeddings\\Q9Y2U9_9bcc_A_PR1.pt",
+    "maskP_source": "pocket_mask.csv",
+    "maskE_source": "pocket_mask.csv"
+  }
+}

@@ -1,0 +1,178 @@
+# =========================
+# Project
+# =========================
+[project]
+seed = 2025
+task = "label"
+device = "cuda"
+
+# =========================
+# Paths
+# =========================
+[paths]
+data_root = "../data"
+protac_csv = "{data_root}/01_raw/protac_01.csv"
+pocket_csv = "{data_root}/08_supplementation/final_uniprot_pocket_mask_plus.csv"
+esm_index_json = "{data_root}/09_esm/esm_index.json"
+processed_dir = "{data_root}/11_processed"
+cache_conformers_dir = "{data_root}/10_cache/conformers"
+
+# =========================
+# Feature columns
+# =========================
+[features]
+prop_cols = [
+  "Molecular Weight","Exact Mass","XLogP3","Heavy Atom Count","Ring Count",
+  "Hydrogen Bond Acceptor Count","Hydrogen Bond Donor Count",
+  "Rotatable Bond Count","Topological Polar Surface Area"
+]
+
+# =========================
+# Split
+# =========================
+[split]
+scheme = "train_test_group"   # "train_test" | "train_test_group" | "cold_both_entity"
+mode = "random"      # only for "train_test"
+train_ratio = 0.80
+test_ratio  = 0.20
+shuffle = true
+seed = 2025
+
+# only for "cold_both_entity"
+poi_col = "Uniprot"
+protac_col = "Smiles"
+poi_holdout_ratio = 0.2
+protac_holdout_ratio = 0.2
+min_test = 100
+max_tries = 300
+top_pool_ratio = 0.8
+
+
+# =========================
+# DataLoader
+# =========================
+[dataloader]
+batch_size = 2
+num_workers = 0
+pin_memory = true
+persistent_workers = false
+prefetch_factor = 2
+drop_last = false
+
+# =========================
+# Molecule / RDKit / Conformer
+# =========================
+[molecule]
+K = 2
+seed_base = 2025
+max_attempts = 50
+uff_max_iters = 200
+add_hs = true
+rdkit_threads = 1
+
+use_random_coords = true
+enforce_chirality = true
+ignore_smoothing_failures = true
+prune_rms_thresh = -1.0
+use_small_ring_torsions = true
+
+# Model-side molecule params (for ProtacModel)
+atom_emb_dim = 64
+max_atomic_num = 128
+egnn_layers = 4
+edge_mlp_dim = 128
+dropout = 0.10
+attn_temperature = 1.0
+
+props_dim = 9
+props_mlp_hidden = 128
+props_mlp_layers = 2
+z_m_dim = 512
+
+# =========================
+# Prepare / Precheck / Cache
+# =========================
+[prepare]
+check_esm_exists = true
+check_pocket_exists = false
+
+precache_conformers = false
+precache_max_rows = 200
+save_format = "parquet"   # "csv" | "parquet" ...
+
+# =========================
+# Model
+# =========================
+[model]
+dropout = 0.10
+
+# =========================
+# Protein encoder projection
+# =========================
+[protein]
+in_dim = 1280
+proj_dim = 256
+use_layernorm = true
+
+# =========================
+# Cross-attention (P<-M, E<-M)
+# =========================
+[attention]
+use_cross_attn = true
+n_heads = 4
+attn_dropout = 0.10
+use_layernorm = true
+
+pool = "attn"            # "attn" | "mean" | "max"
+pool_attn_hidden = 128
+
+# =========================
+# Evidence losses
+# =========================
+[evidence]
+use_evidence = true
+lambda_align = 0.5
+lambda_evid = 0.01
+
+# =========================
+# Fusion head
+# =========================
+[fusion]
+t0_hidden = 512
+t0_layers = 2
+
+final_hidden = 256
+final_layers = 2
+
+# =========================
+# Train
+# =========================
+[train]
+epochs = 100
+lr = 1e-5
+weight_decay = 1e-4
+grad_clip = 0.5
+log_every = 100
+amp = false
+auto_threshold = true
+threshold_grid = 91  #19
+align_warmup_epochs = 0
+evid_warmup_epochs  = 0
+
+# checkpoint / log
+out_dir = "../runs/dir"
+save_best_metric = "val_auc"
+
+
+# =========================
+# Profiles
+# =========================
+[profiles.windows]
+
+[profiles.windows.dataloader]
+batch_size = 4
+num_workers = 0
+pin_memory = true
+
+[profiles.windows.molecule]
+rdkit_threads = 1

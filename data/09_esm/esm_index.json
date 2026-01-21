@@ -1,0 +1,503 @@
+{
+  "G0R7E2": [
+    "..\\data\\09_esm\\residue_embeddings\\G0R7E2_5uro_A_AC1.pt"
+  ],
+  "O00444": [
+    "..\\data\\09_esm\\residue_embeddings\\O00444_3cok_A_AC5.pt"
+  ],
+  "O14744": [
+    "..\\data\\09_esm\\residue_embeddings\\O14744_6v0p_A_AC4.pt"
+  ],
+  "O14965": [
+    "..\\data\\09_esm\\residue_embeddings\\O14965_2j4z_A_AC4.pt"
+  ],
+  "O15164": [
+    "..\\data\\09_esm\\residue_embeddings\\O15164_4ybm_A_AC5.pt"
+  ],
+  "O15264": [
+    "..\\data\\09_esm\\residue_embeddings\\O15264_8x23_A_PR1.pt"
+  ],
+  "O15379": [
+    "..\\data\\09_esm\\residue_embeddings\\O15379_4a69_A_BC4.pt"
+  ],
+  "O43353": [
+    "..\\data\\09_esm\\residue_embeddings\\O43353_8aza_A_PR1.pt"
+  ],
+  "O43924": [
+    "..\\data\\09_esm\\residue_embeddings\\O43924_4jv8_B_AC1.pt"
+  ],
+  "O60674": [
+    "..\\data\\09_esm\\residue_embeddings\\O60674_4z32_A_PR10.pt"
+  ],
+  "O60760": [
+    "..\\data\\09_esm\\residue_embeddings\\O60760_7jr8_A_PR1.pt"
+  ],
+  "O60885": [
+    "..\\data\\09_esm\\residue_embeddings\\O60885_6dne_A_AC1.pt"
+  ],
+  "O75530": [
+    "..\\data\\09_esm\\residue_embeddings\\O75530_8vmi_A_PR2.pt"
+  ],
+  "O75533": [
+    "..\\data\\09_esm\\residue_embeddings\\O75533_7q4o_A_PR2.pt"
+  ],
+  "O75608": [
+    "..\\data\\09_esm\\residue_embeddings\\O75608_5sym_A_AC1.pt"
+  ],
+  "O96013": [
+    "..\\data\\09_esm\\residue_embeddings\\O96013_5upl_A_PR1.pt"
+  ],
+  "O96028": [
+    "..\\data\\09_esm\\residue_embeddings\\O96028_7cro_I_PR1.pt"
+  ],
+  "P00338": [
+    "..\\data\\09_esm\\residue_embeddings\\P00338_5w8j_A_AC1.pt"
+  ],
+  "P00533": [
+    "..\\data\\09_esm\\residue_embeddings\\P00533_7syd_A_PR2.pt"
+  ],
+  "P00918": [
+    "..\\data\\09_esm\\residue_embeddings\\P00918_3k34_A_AC3.pt"
+  ],
+  "P01116": [
+    "..\\data\\09_esm\\residue_embeddings\\P01116_7vvb_A_PR1.pt"
+  ],
+  "P03372": [
+    "..\\data\\09_esm\\residue_embeddings\\P03372_2ocf_A_AC1.pt"
+  ],
+  "P03436": [
+    "..\\data\\09_esm\\residue_embeddings\\P03436_6bkm_B_PR1.pt"
+  ],
+  "P04035": [
+    "..\\data\\09_esm\\residue_embeddings\\P04035_1dqa_A_AC1.pt"
+  ],
+  "P04629": [
+    "..\\data\\09_esm\\residue_embeddings\\P04629_7n3t_A_PR1.pt"
+  ],
+  "P06493": [
+    "..\\data\\09_esm\\residue_embeddings\\P06493_6gu2_A_AC1.pt"
+  ],
+  "P07195": [
+    "..\\data\\09_esm\\residue_embeddings\\P07195_8s88_A_PR1.pt"
+  ],
+  "P07437": [
+    "..\\data\\09_esm\\residue_embeddings\\P07437_7ttt_A_PR10.pt"
+  ],
+  "P07900": [
+    "..\\data\\09_esm\\residue_embeddings\\P07900_7krj_A_PR2.pt"
+  ],
+  "P08581": [
+    "..\\data\\09_esm\\residue_embeddings\\P08581_7mo9_E_PR2.pt"
+  ],
+  "P09874": [
+    "..\\data\\09_esm\\residue_embeddings\\P09874_4dqy_C_AC3.pt"
+  ],
+  "P0DTD1": [
+    "..\\data\\09_esm\\residue_embeddings\\P0DTD1_8yb5_A_PR1.pt"
+  ],
+  "P10275": [
+    "..\\data\\09_esm\\residue_embeddings\\P10275_5cj6_A_AC1.pt"
+  ],
+  "P10415": [
+    "..\\data\\09_esm\\residue_embeddings\\P10415_5jsn_A_PR3.pt"
+  ],
+  "P10636": [
+    "..\\data\\09_esm\\residue_embeddings\\P10636_9pgo_A_PR1.pt"
+  ],
+  "P11362": [
+    "..\\data\\09_esm\\residue_embeddings\\P11362_8jqi_B_PR4.pt"
+  ],
+  "P11474": [
+    "..\\data\\09_esm\\residue_embeddings\\P11474_3d24_A_PR1.pt"
+  ],
+  "P11802": [
+    "..\\data\\09_esm\\residue_embeddings\\P11802_3g33_A_PR2.pt"
+  ],
+  "P14174": [
+    "..\\data\\09_esm\\residue_embeddings\\P14174_9jit_A_PR1.pt"
+  ],
+  "P14625": [
+    "..\\data\\09_esm\\residue_embeddings\\P14625_9n9j_y3_PR1.pt"
+  ],
+  "P14679": [
+    "..\\data\\09_esm\\residue_embeddings\\P14679_7rk7_C_PR2.pt"
+  ],
+  "P14902": [
+    "..\\data\\09_esm\\residue_embeddings\\P14902_4u72_A_AC1.pt"
+  ],
+  "P15056": [
+    "..\\data\\09_esm\\residue_embeddings\\P15056_8vys_A_PR1.pt"
+  ],
+  "P15170": [
+    "..\\data\\09_esm\\residue_embeddings\\P15170_5lzt_JJ_BI4.pt"
+  ],
+  "P15559": [
+    "..\\data\\09_esm\\residue_embeddings\\P15559_5fuq_A_AC1.pt"
+  ],
+  "P16591": [
+    "..\\data\\09_esm\\residue_embeddings\\P16591_2kk6_A_PR1.pt"
+  ],
+  "P17706": [
+    "..\\data\\09_esm\\residue_embeddings\\P17706_7f5n_A_PR1.pt"
+  ],
+  "P18031": [
+    "..\\data\\09_esm\\residue_embeddings\\P18031_1a5y_A_PR1.pt"
+  ],
+  "P21802": [
+    "..\\data\\09_esm\\residue_embeddings\\P21802_6v6q_A_AC1.pt"
+  ],
+  "P22736": [
+    "..\\data\\09_esm\\residue_embeddings\\P22736_2qw4_A_PR3.pt"
+  ],
+  "P23458": [
+    "..\\data\\09_esm\\residue_embeddings\\P23458_5l04_A_PR1.pt"
+  ],
+  "P24941": [
+    "..\\data\\09_esm\\residue_embeddings\\P24941_6q4g_A_AC1.pt"
+  ],
+  "P25440": [
+    "..\\data\\09_esm\\residue_embeddings\\P25440_4uyg_A_AC1.pt"
+  ],
+  "P26447": [
+    "..\\data\\09_esm\\residue_embeddings\\P26447_4cfr_A_AC1.pt"
+  ],
+  "P27361": [
+    "..\\data\\09_esm\\residue_embeddings\\P27361_4qtb_A_BC9.pt"
+  ],
+  "P29597": [
+    "..\\data\\09_esm\\residue_embeddings\\P29597_4oli_A_AC2.pt"
+  ],
+  "P30291": [
+    "..\\data\\09_esm\\residue_embeddings\\P30291_8bju_A_PR1.pt"
+  ],
+  "P30530": [
+    "..\\data\\09_esm\\residue_embeddings\\P30530_5u6b_A_AC1.pt"
+  ],
+  "P31749": [
+    "..\\data\\09_esm\\residue_embeddings\\P31749_7nh5_A_PR1.pt"
+  ],
+  "P31751": [
+    "..\\data\\09_esm\\residue_embeddings\\P31751_8q61_A_PR1.pt"
+  ],
+  "P33981": [
+    "..\\data\\09_esm\\residue_embeddings\\P33981_6gvj_A_AC4.pt"
+  ],
+  "P35348": [
+    "..\\data\\09_esm\\residue_embeddings\\P35348_7ym8_A_PR1.pt"
+  ],
+  "P35613": [
+    "..\\data\\09_esm\\residue_embeddings\\P35613_7cko_B_AC1.pt"
+  ],
+  "P35968": [
+    "..\\data\\09_esm\\residue_embeddings\\P35968_3v2a_R_PR1.pt"
+  ],
+  "P36507": [
+    "..\\data\\09_esm\\residue_embeddings\\P36507_1s9i_A_AC3.pt"
+  ],
+  "P36888": [
+    "..\\data\\09_esm\\residue_embeddings\\P36888_7qdp_E_PR2.pt"
+  ],
+  "P36969": [
+    "..\\data\\09_esm\\residue_embeddings\\P36969_9j6l_A_PR1.pt"
+  ],
+  "P37268": [
+    "..\\data\\09_esm\\residue_embeddings\\P37268_3vj8_A_PR1.pt"
+  ],
+  "P37840": [
+    "..\\data\\09_esm\\residue_embeddings\\P37840_9euu_A_PR1.pt"
+  ],
+  "P40337": [
+    "..\\data\\09_esm\\residue_embeddings\\P40337_8qvu_B_PR1.pt"
+  ],
+  "P40763": [
+    "..\\data\\09_esm\\residue_embeddings\\P40763_6tlc_A_PR1.pt"
+  ],
+  "P41182": [
+    "..\\data\\09_esm\\residue_embeddings\\P41182_6xmx_A_AC1.pt"
+  ],
+  "P42226": [
+    "..\\data\\09_esm\\residue_embeddings\\P42226_4y5u_A_AC1.pt"
+  ],
+  "P42229": [
+    "..\\data\\09_esm\\residue_embeddings\\P42229_7ubt_A_PR1.pt"
+  ],
+  "P42336": [
+    "..\\data\\09_esm\\residue_embeddings\\P42336_4jps_A_AC2.pt"
+  ],
+  "P42345": [
+    "..\\data\\09_esm\\residue_embeddings\\P42345_8era_A_PR1.pt"
+  ],
+  "P43490": [
+    "..\\data\\09_esm\\residue_embeddings\\P43490_8dsc_A_PR1.pt"
+  ],
+  "P49336": [
+    "..\\data\\09_esm\\residue_embeddings\\P49336_8tq2_A_PR1.pt"
+  ],
+  "P49840": [
+    "..\\data\\09_esm\\residue_embeddings\\P49840_7sxf_A_PR1.pt"
+  ],
+  "P49841": [
+    "..\\data\\09_esm\\residue_embeddings\\P49841_1j1b_A_AC1.pt"
+  ],
+  "P50750": [
+    "..\\data\\09_esm\\residue_embeddings\\P50750_4ec9_A_PR1.pt"
+  ],
+  "P51531": [
+    "..\\data\\09_esm\\residue_embeddings\\P51531_9ayq_A_PR2.pt"
+  ],
+  "P51532": [
+    "..\\data\\09_esm\\residue_embeddings\\P51532_6lth_I_AC1.pt"
+  ],
+  "P51617": [
+    "..\\data\\09_esm\\residue_embeddings\\P51617_6bfn_A_AC2.pt"
+  ],
+  "P51692": [
+    "..\\data\\09_esm\\residue_embeddings\\P51692_6mbz_A_PR2.pt"
+  ],
+  "P52333": [
+    "..\\data\\09_esm\\residue_embeddings\\P52333_3lxl_A_AC1.pt"
+  ],
+  "P52789": [
+    "..\\data\\09_esm\\residue_embeddings\\P52789_5hex_A_AC1.pt"
+  ],
+  "P53350": [
+    "..\\data\\09_esm\\residue_embeddings\\P53350_2owb_A_AC4.pt"
+  ],
+  "P56524": [
+    "..\\data\\09_esm\\residue_embeddings\\P56524_2vqm_A_AC3.pt"
+  ],
+  "P61964": [
+    "..\\data\\09_esm\\residue_embeddings\\P61964_7bed_A_AC1.pt"
+  ],
+  "P62937": [
+    "..\\data\\09_esm\\residue_embeddings\\P62937_9e3s_C_PR1.pt"
+  ],
+  "P62942": [
+    "..\\data\\09_esm\\residue_embeddings\\P62942_8x6p_A_PR1.pt"
+  ],
+  "P98170": [
+    "..\\data\\09_esm\\residue_embeddings\\P98170_1i4o_C_PR2.pt"
+  ],
+  "Q00534": [
+    "..\\data\\09_esm\\residue_embeddings\\Q00534_1blx_A_CAB.pt"
+  ],
+  "Q00535": [
+    "..\\data\\09_esm\\residue_embeddings\\Q00535_3o0g_A_AC1.pt"
+  ],
+  "Q00987": [
+    "..\\data\\09_esm\\residue_embeddings\\Q00987_8bgu_F_PR6.pt"
+  ],
+  "Q02750": [
+    "..\\data\\09_esm\\residue_embeddings\\Q02750_9ay7_B_PR1.pt"
+  ],
+  "Q03111": [
+    "..\\data\\09_esm\\residue_embeddings\\Q03111_8pji_A_PR1.pt"
+  ],
+  "Q05397": [
+    "..\\data\\09_esm\\residue_embeddings\\Q05397_4ny0_A_PR1.pt"
+  ],
+  "Q06124": [
+    "..\\data\\09_esm\\residue_embeddings\\Q06124_4gwf_A_AC8.pt"
+  ],
+  "Q06187": [
+    "..\\data\\09_esm\\residue_embeddings\\Q06187_6vxq_A_AC2.pt"
+  ],
+  "Q06418": [
+    "..\\data\\09_esm\\residue_embeddings\\Q06418_1rhf_A_AC5.pt"
+  ],
+  "Q07817": [
+    "..\\data\\09_esm\\residue_embeddings\\Q07817_8fy0_D_PR1.pt"
+  ],
+  "Q07820": [
+    "..\\data\\09_esm\\residue_embeddings\\Q07820_5jsb_A_PR2.pt"
+  ],
+  "Q07889": [
+    "..\\data\\09_esm\\residue_embeddings\\Q07889_3ksy_A_PR1.pt"
+  ],
+  "Q08881": [
+    "..\\data\\09_esm\\residue_embeddings\\Q08881_9nwx_A_PR1.pt"
+  ],
+  "Q09472": [
+    "..\\data\\09_esm\\residue_embeddings\\Q09472_8hag_K_PR1.pt"
+  ],
+  "Q12830": [
+    "..\\data\\09_esm\\residue_embeddings\\Q12830_2ri7_A_AC3.pt"
+  ],
+  "Q12834": [
+    "..\\data\\09_esm\\residue_embeddings\\Q12834_9i69_A_PR1.pt"
+  ],
+  "Q12866": [
+    "..\\data\\09_esm\\residue_embeddings\\Q12866_7aaz_A_AC1.pt"
+  ],
+  "Q13153": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13153_3q52_A_PR1.pt"
+  ],
+  "Q13155": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13155_5a1n_B_AC2.pt"
+  ],
+  "Q13164": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13164_4ic7_A_AC1.pt"
+  ],
+  "Q13177": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13177_9m41_A_PR2.pt"
+  ],
+  "Q13489": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13489_2uvl_A_AC1.pt"
+  ],
+  "Q13490": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13490_3t6p_A_AC1.pt"
+  ],
+  "Q13547": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13547_4bkx_B_AC2.pt"
+  ],
+  "Q13882": [
+    "..\\data\\09_esm\\residue_embeddings\\Q13882_6cz4_A_AC1.pt"
+  ],
+  "Q14004": [
+    "..\\data\\09_esm\\residue_embeddings\\Q14004_5efq_A_AC1.pt"
+  ],
+  "Q14145": [
+    "..\\data\\09_esm\\residue_embeddings\\Q14145_6wcq_C_PR1.pt"
+  ],
+  "Q14289": [
+    "..\\data\\09_esm\\residue_embeddings\\Q14289_4eku_A_PR1.pt"
+  ],
+  "Q15022": [
+    "..\\data\\09_esm\\residue_embeddings\\Q15022_8vmi_L_PR5.pt"
+  ],
+  "Q15059": [
+    "..\\data\\09_esm\\residue_embeddings\\Q15059_2yw5_A_PR1.pt"
+  ],
+  "Q15418": [
+    "..\\data\\09_esm\\residue_embeddings\\Q15418_3rny_A_AC1.pt"
+  ],
+  "Q15759": [
+    "..\\data\\09_esm\\residue_embeddings\\Q15759_3gc9_A_AC2.pt"
+  ],
+  "Q15910": [
+    "..\\data\\09_esm\\residue_embeddings\\Q15910_5hyn_A_AC9.pt"
+  ],
+  "Q16288": [
+    "..\\data\\09_esm\\residue_embeddings\\Q16288_6kzd_A_AC1.pt"
+  ],
+  "Q16539": [
+    "..\\data\\09_esm\\residue_embeddings\\Q16539_3oef_X_PR1.pt"
+  ],
+  "Q16678": [
+    "..\\data\\09_esm\\residue_embeddings\\Q16678_3pm0_A_AC1.pt"
+  ],
+  "Q460N5": [
+    "..\\data\\09_esm\\residue_embeddings\\Q460N5_4d86_A_AC2.pt"
+  ],
+  "Q5S007": [
+    "..\\data\\09_esm\\residue_embeddings\\Q5S007_8tze_A_PR1.pt"
+  ],
+  "Q86U86": [
+    "..\\data\\09_esm\\residue_embeddings\\Q86U86_7y8r_U_PR26.pt"
+  ],
+  "Q86WV6": [
+    "..\\data\\09_esm\\residue_embeddings\\Q86WV6_8ywb_A_PR1.pt"
+  ],
+  "Q86X55": [
+    "..\\data\\09_esm\\residue_embeddings\\Q86X55_2y1w_A_AC1.pt"
+  ],
+  "Q8IXJ6": [
+    "..\\data\\09_esm\\residue_embeddings\\Q8IXJ6_5fyq_A_AC2.pt"
+  ],
+  "Q8N4E7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q8N4E7_7o63_A_PR1.pt"
+  ],
+  "Q8NB16": [
+    "..\\data\\09_esm\\residue_embeddings\\Q8NB16_6lk5_A_PR1.pt"
+  ],
+  "Q8TBX8": [
+    "..\\data\\09_esm\\residue_embeddings\\Q8TBX8_2gk9_A_PR3.pt"
+  ],
+  "Q92769": [
+    "..\\data\\09_esm\\residue_embeddings\\Q92769_7zzp_A_PR1.pt"
+  ],
+  "Q92793": [
+    "..\\data\\09_esm\\residue_embeddings\\Q92793_8han_K_PR1.pt"
+  ],
+  "Q92830": [
+    "..\\data\\09_esm\\residue_embeddings\\Q92830_1z4r_A_AC1.pt"
+  ],
+  "Q92831": [
+    "..\\data\\09_esm\\residue_embeddings\\Q92831_1cm0_A_AC2.pt"
+  ],
+  "Q92918": [
+    "..\\data\\09_esm\\residue_embeddings\\Q92918_7kac_A_AC1.pt"
+  ],
+  "Q93009": [
+    "..\\data\\09_esm\\residue_embeddings\\Q93009_9k2w_A_PR2.pt"
+  ],
+  "Q96BR1": [
+    "..\\data\\09_esm\\residue_embeddings\\Q96BR1_6edx_A_AC1.pt"
+  ],
+  "Q96C86": [
+    "..\\data\\09_esm\\residue_embeddings\\Q96C86_1st0_A_AC4.pt"
+  ],
+  "Q96RR4": [
+    "..\\data\\09_esm\\residue_embeddings\\Q96RR4_6cmj_A_AC1.pt"
+  ],
+  "Q96SW2": [
+    "..\\data\\09_esm\\residue_embeddings\\Q96SW2_8tnq_B_PR2.pt"
+  ],
+  "Q9BV86": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9BV86_5cvd_A_AC1.pt"
+  ],
+  "Q9BXF3": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9BXF3_8ru1_A_PR1.pt"
+  ],
+  "Q9BY41": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9BY41_5dc8_A_AC7.pt"
+  ],
+  "Q9BZ95": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9BZ95_7crq_I_PR3.pt"
+  ],
+  "Q9H8M2": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9H8M2_5twx_A_AC4.pt"
+  ],
+  "Q9NPI1": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NPI1_7vdv_T_PR2.pt"
+  ],
+  "Q9NTG7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NTG7_8bbk_A_PR6.pt"
+  ],
+  "Q9NWZ3": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NWZ3_8dks_A_PR1.pt"
+  ],
+  "Q9NXF7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NXF7_8g46_B_PR1.pt"
+  ],
+  "Q9NYV4": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NYV4_4nst_A_AC1.pt"
+  ],
+  "Q9NZQ7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9NZQ7_4z18_A_AC1.pt"
+  ],
+  "Q9UBN7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9UBN7_5edu_A_PR2.pt"
+  ],
+  "Q9UGN5": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9UGN5_6x0l_P_PR1.pt"
+  ],
+  "Q9UK73": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9UK73_8wqf_F_PR7.pt"
+  ],
+  "Q9UM73": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9UM73_7nx3_A_PR2.pt"
+  ],
+  "Q9Y243": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9Y243_2x18_A_AC1.pt"
+  ],
+  "Q9Y2I7": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9Y2I7_7k2v_A_PR1.pt"
+  ],
+  "Q9Y4B6": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9Y4B6_7v7c_A_PR8.pt"
+  ],
+  "Q9Y616": [
+    "..\\data\\09_esm\\residue_embeddings\\Q9Y616_6ziw_I_AC1.pt"
+  ]
+}
