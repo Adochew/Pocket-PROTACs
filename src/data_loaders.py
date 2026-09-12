@@ -17,9 +17,24 @@ def build_loaders(cfg: dict):
 
     ds = ProtacDataset(table_path, cfg)
 
+    # Select models and thresholds using an independent validation subset.
+    if "val" not in sp:
+        from sklearn.model_selection import GroupShuffleSplit
+        indices = sp["train"]
+        groups = ds.df.iloc[indices]["Smiles"].astype(str).to_numpy()
+        splitter = GroupShuffleSplit(n_splits=1,
+            test_size=float(cfg.get("split", {}).get("validation_fraction", 0.125)),
+            random_state=int(cfg.get("project", {}).get("seed", 2025)))
+        train_pos, val_pos = next(splitter.split(indices, groups=groups))
+        sp = {"train": [indices[i] for i in train_pos],
+              "val": [indices[i] for i in val_pos], "test": sp["test"]}
+    partitions = [set(sp[k]) for k in ("train", "val", "test")]
+    if any(partitions[i] & partitions[j] for i in range(3) for j in range(i)):
+        raise ValueError("Train, validation and test rows must be disjoint")
+    ds.resolved_splits = sp
     tr = Subset(ds, sp["train"])
+    va = Subset(ds, sp["val"])
     te = Subset(ds, sp["test"])
-    va = te
 
     dl_cfg = cfg.get("dataloader", {})
     batch_size = int(dl_cfg.get("batch_size", 4))

@@ -127,12 +127,10 @@ pool = "attn"            # "attn" | "mean" | "max"
 pool_attn_hidden = 128
 
 # =========================
-# Evidence losses
+# Direct pocket coverage loss
 # =========================
-[evidence]
-use_evidence = true
-lambda_align = 0.5
-lambda_evid = 0.01
+[pocket_loss]
+lambda_pocket = 0.01
 
 # =========================
 # Fusion head
@@ -156,11 +154,10 @@ log_every = 100
 amp = false
 auto_threshold = true
 threshold_grid = 91  #19
-align_warmup_epochs = 0
-evid_warmup_epochs  = 0
+pocket_warmup_epochs = 3
 
 # checkpoint / log
-out_dir = "../runs/dir"
+out_dir = "../runs/pocket_coverage_001"
 save_best_metric = "val_auc"
 
 

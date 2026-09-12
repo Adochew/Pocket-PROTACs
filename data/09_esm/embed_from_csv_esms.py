@@ -52,7 +52,7 @@ def main():
     esm = esm.to(device).eval()
 
     # 2) Read CSV
-    df = pd.read_csv(args.csv)
+    df = pd.read_csv(args.csv, dtype={"mask": str}, keep_default_na=False)
     required_cols = ["uniprot", "pdb", "chain", "site_id", "sequence", "mask"]
     for c in required_cols:
         if c not in df.columns:

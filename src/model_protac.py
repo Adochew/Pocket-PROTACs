@@ -123,7 +123,7 @@ class ProtacFullModel(nn.Module):
     Implements:
       EGNN (per conformer) -> attention over conformers -> fused A (nodes) and g_M (global)
       CrossAttn: P<-M and E<-M
-      Evidence + cooperative fusion -> logits
+      Additive interaction fusion -> logits; direct pocket coverage regularization
     """
     def __init__(self, cfg: Dict[str, Any]):
         super().__init__()
@@ -134,7 +134,7 @@ class ProtacFullModel(nn.Module):
         pcfg = cfg["protein"]
         gcfg = cfg["molecule"]
         acfg = cfg["attention"]
-        ecfg = cfg["evidence"]
+        pcov_cfg = cfg.get("pocket_loss", {})
         fcfg = cfg["fusion"]
 
         self.dropout = float(mcfg.get("dropout", 0.1))
@@ -195,18 +195,14 @@ class ProtacFullModel(nn.Module):
         else:
             self.pool_scorer = None
 
-        # ---- evidence heads ----
-        # e = sigmoid(W b + b)
-        self.evidence_P = nn.Sequential(nn.Linear(d, d), nn.Sigmoid())
-        self.evidence_E = nn.Sequential(nn.Linear(d, d), nn.Sigmoid())
-
-        self.lambda_align = float(ecfg.get("lambda_align", 0.5))
-        self.lambda_evid = float(ecfg.get("lambda_evid", 0.01))
-
-        # ---- cooperative fusion ----
-        # beta = softplus(w^T z_M + b)
-        self.beta_fc = nn.Linear(z_m_dim, 1)
-        self.beta_act = nn.Softplus()
+        # Legacy evidence and gate (disabled for the coverage-loss experiment):
+        # self.evidence_P = nn.Sequential(nn.Linear(d, d), nn.Sigmoid())
+        # self.evidence_E = nn.Sequential(nn.Linear(d, d), nn.Sigmoid())
+        # self.lambda_align = float(ecfg.get("lambda_align", 0.5))
+        # self.lambda_evid = float(ecfg.get("lambda_evid", 0.01))
+        # self.beta_fc = nn.Linear(z_m_dim, 1)
+        # self.beta_act = nn.Softplus()
+        self.lambda_pocket = float(pcov_cfg.get("lambda_pocket", 0.1))
 
         # t0 = MLP([z_P; z_E; z_M])
         t0_in = d + d + z_m_dim
@@ -361,18 +357,16 @@ class ProtacFullModel(nn.Module):
         r_P = (a_P * pocket_mask_P.float()).sum(dim=1)            # [B]
         r_E = (a_E * pocket_mask_E.float()).sum(dim=1)            # [B]
 
-        # ----- Evidence calibration -----
-        e_P = self.evidence_P(b_P)                                # [B,d] in (0,1)
-        e_E = self.evidence_E(b_E)                                # [B,d]
-
-        s_P = e_P.mean(dim=1)                                     # [B]
-        s_E = e_E.mean(dim=1)                                     # [B]
-
-        # ----- Cooperative fusion -----
-        beta = self.beta_act(self.beta_fc(z_M)).squeeze(-1)       # [B] >=0
-        gate = 1.0 + beta * (e_P * e_E).mean(dim=1)               # [B]
-        u = b_P + b_E                                             # [B,d]
-        u = u * gate.unsqueeze(-1)                                # [B,d]
+        # Legacy evidence-dependent fusion, retained for reference:
+        # e_P = self.evidence_P(b_P)                                # [B,d] in (0,1)
+        # e_E = self.evidence_E(b_E)                                # [B,d]
+        # s_P = e_P.mean(dim=1)                                     # [B]
+        # s_E = e_E.mean(dim=1)                                     # [B]
+        # beta = self.beta_act(self.beta_fc(z_M)).squeeze(-1)       # [B] >=0
+        # gate = 1.0 + beta * (e_P * e_E).mean(dim=1)               # [B]
+        # u = b_P + b_E                                             # [B,d]
+        # u = u * gate.unsqueeze(-1)                                # [B,d]
+        u = b_P + b_E
 
         t0 = self.t0_mlp(torch.cat([z_Pd, z_Ed, z_M], dim=-1))     # [B,t0_hidden]
         t = self.head(torch.cat([u, t0], dim=-1))                  # [B,1] logits
@@ -382,11 +376,10 @@ class ProtacFullModel(nn.Module):
 
         aux = {
             "pi": pi_list,            # list of [K] tensors (cpu/detached)
-            "r_P": r_P, "r_E": r_E,   # [B]
-            "s_P": s_P, "s_E": s_E,   # [B]
-            "e_P": e_P, "e_E": e_E,   # [B,d]
+            "r_P": r_P, "r_E": r_E,   # [B], keep gradients
+            "pocket_valid_P": (pocket_mask_P & H_P_mask).any(dim=1),
+            "pocket_valid_E": (pocket_mask_E & H_E_mask).any(dim=1),
             "a_P": a_P, "a_E": a_E,   # [B,L]
-            "beta": beta,             # [B]
         }
         aux.update({
             "attn_w_P": attn_w_P.detach(),  # [B,Lp,Nmax]
@@ -406,23 +399,10 @@ class ProtacFullModel(nn.Module):
         # classification
         L_cls = F.binary_cross_entropy_with_logits(logits, y)
 
-        # align: (mean(e)-r)^2 (we already stored s_P/s_E as mean(e))
-        rP, rE = aux["r_P"], aux["r_E"]            # [B]
-        sP, sE = aux["s_P"], aux["s_E"]            # [B]
-        L_align = ((sP - rP) ** 2).mean() + ((sE - rE) ** 2).mean()
-
-        # evidence regularization: mean(e*(1-e))
-        eP, eE = aux["e_P"], aux["e_E"]
-        L_evid = (eP * (1 - eP)).mean() + (eE * (1 - eE)).mean()
-
-        # weights from config
-        lam1 = float(self.lambda_align)
-        lam2 = float(self.lambda_evid)
-        L = L_cls + lam1 * L_align + lam2 * L_evid
-
-        return {
-            "L": L,
-            "L_cls": L_cls,
-            "L_align": L_align,
-            "L_evid": L_evid,
-        }
+        # Maximize coverage only where a mapped pocket exists.
+        r = torch.stack([aux["r_P"], aux["r_E"]], dim=1)
+        valid = torch.stack([aux["pocket_valid_P"], aux["pocket_valid_E"]], dim=1)
+        weights = valid.to(r.dtype)
+        L_pocket = ((1.0 - r) * weights).sum() / weights.sum().clamp(min=1.0)
+        return {"L": L_cls + self.lambda_pocket * L_pocket,
+                "L_cls": L_cls, "L_pocket": L_pocket}

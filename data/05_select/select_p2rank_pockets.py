@@ -1,5 +1,8 @@
 import pandas as pd
 
+# Candidate count per protein; 1 restores the previous selection width.
+TOP_K = 3
+
 BEST = "../02_uniprot/uniprot_best_pdb.csv"
 POCKETS = "../04_pockets_p2rank/p2rank_pockets.csv"
 RES = "../04_pockets_p2rank/p2rank_pocket_residues.csv"
@@ -78,7 +81,7 @@ def main():
         ascending=[True, False, False, False, False]
     )
 
-    selected = merged.groupby("uniprot", as_index=False).head(1)
+    selected = merged.groupby("uniprot", as_index=False).head(TOP_K)
 
     selected.to_csv(OUT1, index=False, encoding="utf-8-sig")
 

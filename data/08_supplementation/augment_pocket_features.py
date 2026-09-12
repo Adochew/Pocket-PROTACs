@@ -245,7 +245,7 @@ def main():
         raise RuntimeError("Biopython not found. Please `pip install biopython` in your env.")
 
     logs = []
-    mask_df = pd.read_csv(FINAL_MASK)
+    mask_df = pd.read_csv(FINAL_MASK, dtype={"mask": str}, keep_default_na=False)
     res_df  = pd.read_csv(FINAL_RES)
 
     for c in ["pdb", "site_id", "chain"]:

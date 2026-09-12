@@ -118,38 +118,13 @@ def ramp01(epoch: int, warmup_epochs: int) -> float:
     t = (epoch - 1) / float(warmup_epochs - 1)
     return float(np.clip(t, 0.0, 1.0))
 
-def scheduled_total_loss(
-    losses: Dict[str, torch.Tensor],
-    model: nn.Module,
-    epoch: int,
-    align_warmup_epochs: int,
-    evid_warmup_epochs: int,
-) -> Tuple[torch.Tensor, Dict[str, float]]:
-
-    L_cls = losses["L_cls"]
-    L_align = losses["L_align"]
-    L_evid = losses["L_evid"]
-
-    lam_align = float(getattr(model, "lambda_align", 0.0))
-    lam_evid = float(getattr(model, "lambda_evid", 0.0))
-
-    s_align = ramp01(epoch, align_warmup_epochs) if lam_align != 0.0 else 0.0
-    s_evid  = ramp01(epoch, evid_warmup_epochs)  if lam_evid  != 0.0 else 0.0
-
-    w_align = lam_align * s_align
-    w_evid  = lam_evid  * s_evid
-
-    L = L_cls + (w_align * L_align) + (w_evid * L_evid)
-
-    meta = {
-        "lam_align": lam_align,
-        "lam_evid": lam_evid,
-        "s_align": float(s_align),
-        "s_evid": float(s_evid),
-        "w_align": float(w_align),
-        "w_evid": float(w_evid),
+def scheduled_total_loss(losses, model, epoch, pocket_warmup_epochs):
+    lam = float(model.lambda_pocket)
+    scale = ramp01(epoch, pocket_warmup_epochs) if lam != 0.0 else 0.0
+    weight = lam * scale
+    return losses["L_cls"] + weight * losses["L_pocket"], {
+        "lam_pocket": lam, "s_pocket": scale, "w_pocket": weight,
     }
-    return L, meta
 
 
 # -------------------------
@@ -161,12 +136,14 @@ def run_eval_collect(
     loader,
     device: torch.device,
     epoch: int,
-    align_warmup_epochs: int,
-    evid_warmup_epochs: int,
+    pocket_warmup_epochs: int,
 ) -> Dict[str, Any]:
 
     model.eval()
     y_all, p_all = [], []
+    coverage_sum = 0.0
+    coverage_count = 0
+    cls_sum = 0.0
     loss_sum = 0.0
     n_batches = 0
     last_meta = None
@@ -178,14 +155,18 @@ def run_eval_collect(
         raw_losses = model.compute_losses(logits, y, aux)
         L, meta = scheduled_total_loss(
             raw_losses, model, epoch,
-            align_warmup_epochs=align_warmup_epochs,
-            evid_warmup_epochs=evid_warmup_epochs,
+            pocket_warmup_epochs=pocket_warmup_epochs,
         )
 
         loss_sum += float(L.item())
         n_batches += 1
         last_meta = meta
 
+        cls_sum += float(raw_losses["L_cls"].item())
+        for side in ("P", "E"):
+            valid = aux["pocket_valid_" + side]
+            coverage_sum += float(aux["r_" + side][valid].sum().item())
+            coverage_count += int(valid.sum().item())
         y_all.append(to_numpy(y.view(-1)))
         p_all.append(to_numpy(torch.sigmoid(logits).view(-1)))
 
@@ -194,6 +175,9 @@ def run_eval_collect(
 
     out = {
         "loss": loss_sum / max(1, n_batches),
+        "L_cls": cls_sum / max(1, n_batches),
+        "mean_pocket_coverage": coverage_sum / max(1, coverage_count),
+        "valid_pocket_ends": coverage_count,
         "y_true": y_true,
         "y_score": y_score,
     }
@@ -212,8 +196,7 @@ def run_train_one_epoch(
     epoch: int,
     log_every: int,
     grad_clip: float,
-    align_warmup_epochs: int,
-    evid_warmup_epochs: int,
+    pocket_warmup_epochs: int,
 ) -> Dict[str, float]:
 
     model.train()
@@ -221,8 +204,7 @@ def run_train_one_epoch(
     n_batches = 0
 
     cls_sum = 0.0
-    align_sum = 0.0
-    evid_sum = 0.0
+    pocket_sum = 0.0
 
     last_meta = None
 
@@ -234,8 +216,7 @@ def run_train_one_epoch(
         raw_losses = model.compute_losses(logits, y, aux)
         loss, meta = scheduled_total_loss(
             raw_losses, model, epoch,
-            align_warmup_epochs=align_warmup_epochs,
-            evid_warmup_epochs=evid_warmup_epochs,
+            pocket_warmup_epochs=pocket_warmup_epochs,
         )
 
         loss.backward()
@@ -248,8 +229,7 @@ def run_train_one_epoch(
         last_meta = meta
 
         cls_sum += float(raw_losses["L_cls"].item())
-        align_sum += float(raw_losses["L_align"].item())
-        evid_sum += float(raw_losses["L_evid"].item())
+        pocket_sum += float(raw_losses["L_pocket"].item())
 
         if log_every > 0 and (step % log_every == 0):
             print(f"  [epoch {epoch:03d}] step {step:04d} | loss {loss.item():.4f}")
@@ -257,8 +237,7 @@ def run_train_one_epoch(
     out = {
         "loss": loss_sum / max(1, n_batches),
         "L_cls": cls_sum / max(1, n_batches),
-        "L_align": align_sum / max(1, n_batches),
-        "L_evid": evid_sum / max(1, n_batches),
+        "L_pocket": pocket_sum / max(1, n_batches),
     }
     if last_meta is not None:
         out.update({f"train_{k}": float(v) for k, v in last_meta.items()})
@@ -308,8 +287,7 @@ def main():
     grad_clip = float(tcfg.get("grad_clip", 1.0))
     log_every = int(tcfg.get("log_every", 20))
 
-    align_warmup_epochs = int(tcfg.get("align_warmup_epochs", 10))
-    evid_warmup_epochs  = int(tcfg.get("evid_warmup_epochs", 20))
+    pocket_warmup_epochs = int(tcfg.get("pocket_warmup_epochs", 5))
 
     auto_threshold = bool(tcfg.get("auto_threshold", False))
     fixed_threshold = float(tcfg.get("threshold", 0.5))
@@ -317,6 +295,8 @@ def main():
 
     out_dir = str(tcfg.get("out_dir", "../runs/mvp_run"))
     ensure_dir(out_dir)
+    with open(os.path.join(out_dir, "splits_used.json"), "w", encoding="utf-8") as f:
+        json.dump(ds.resolved_splits, f)
 
     save_best_metric = str(tcfg.get("save_best_metric", "val_auc"))
     if save_best_metric not in ("val_auc", "val_f1", "val_acc", "val_rec", "val_pre"):
@@ -344,16 +324,14 @@ def main():
             model, train_loader, optim, device,
             epoch=epoch, log_every=log_every,
             grad_clip=grad_clip,
-            align_warmup_epochs=align_warmup_epochs,
-            evid_warmup_epochs=evid_warmup_epochs,
+            pocket_warmup_epochs=pocket_warmup_epochs,
         )
         tr_loss = tr_pack["loss"]
 
         val_pack = run_eval_collect(
             model, val_loader, device=device,
             epoch=epoch,
-            align_warmup_epochs=align_warmup_epochs,
-            evid_warmup_epochs=evid_warmup_epochs,
+            pocket_warmup_epochs=pocket_warmup_epochs,
         )
         y_true, y_score = val_pack["y_true"], val_pack["y_score"]
 
@@ -365,6 +343,8 @@ def main():
         val_m = summarize_metrics(y_true, y_score, threshold=cur_thr)
         val_m["loss"] = float(val_pack["loss"])
         val_m["thr"] = float(cur_thr)
+        val_m["mean_pocket_coverage"] = val_pack["mean_pocket_coverage"]
+        val_m["L_cls"] = val_pack["L_cls"]
 
         metric_key = save_best_metric.replace("val_", "")
         cur_score = val_m.get(metric_key, float("nan"))
@@ -393,7 +373,7 @@ def main():
         meta_line = ""
         if "loss_meta" in val_pack:
             meta = val_pack["loss_meta"]
-            meta_line = f" | w_align={meta['w_align']:.4f} w_evid={meta['w_evid']:.4f}"
+            meta_line = f" | w_pocket={meta['w_pocket']:.4f}"
 
         print(
             f"[epoch {epoch:03d}] "
@@ -420,13 +400,14 @@ def main():
     test_pack_best = run_eval_collect(
         model, test_loader, device=device,
         epoch=best_epoch,
-        align_warmup_epochs=align_warmup_epochs,
-        evid_warmup_epochs=evid_warmup_epochs,
+        pocket_warmup_epochs=pocket_warmup_epochs,
     )
 
     test_m = summarize_metrics(test_pack_best["y_true"], test_pack_best["y_score"], threshold=best_thr_used)
     test_m["loss"] = float(test_pack_best["loss"])
     test_m["thr"] = float(best_thr_used)
+    test_m["mean_pocket_coverage"] = test_pack_best["mean_pocket_coverage"]
+    test_m["L_cls"] = test_pack_best["L_cls"]
 
     print(
         f"[test] loss={test_m['loss']:.4f} "

@@ -13,14 +13,14 @@ from rdkit_conformer import smiles_to_conformers_graph
 
 
 # =========================================================
-CKPT_PATH = r"../runs/group_run/best.pt"
+CKPT_PATH = r"../runs/pocket_coverage_001/best.pt"
 
 CASE_INPUT_DIR = r"../data_case/input"  # 里面包含 residue_embeddings/ case_with_props.csv pocket_mask.csv
 RESIDUE_EMB_DIR = os.path.join(CASE_INPUT_DIR, "residue_embeddings")
 CASE_CSV_PATH = os.path.join(CASE_INPUT_DIR, "case_with_props.csv")
 POCKET_MASK_CSV = os.path.join(CASE_INPUT_DIR, "pocket_mask.csv")
 
-OUT_DIR = r"../data_case/output"
+OUT_DIR = r"../data_case/output_coverage_001"
 
 # conformer
 MOL_CFG = {
@@ -146,7 +146,7 @@ def build_uniprot_to_pt_index(residue_dir: str) -> Dict[str, List[str]]:
 def load_pocket_mask_map(pocket_csv: str) -> Dict[str, str]:
     if not os.path.exists(pocket_csv):
         return {}
-    df = pd.read_csv(pocket_csv, low_memory=False)
+    df = pd.read_csv(pocket_csv, low_memory=False, dtype={"mask": str}, keep_default_na=False)
     out = {}
     if "uniprot" not in df.columns or "mask" not in df.columns:
         return out
@@ -364,7 +364,7 @@ def main():
     with open(summary_csv, "w", encoding="utf-8") as f:
         f.write(
             "case_id,compound_id,target_uniprot,e3_uniprot,target,e3,prob,logit,pred,thr,"
-            "r_P,r_E,s_P,s_E,beta,K,Lp,Le,props_dim,target_pt,e3_pt,maskP_src,maskE_src\n"
+            "r_P,r_E,K,Lp,Le,props_dim,target_pt,e3_pt,maskP_src,maskE_src\n"
         )
 
     # ---- iterate rows ----
@@ -381,7 +381,6 @@ def main():
         hooks.add("head_out", model.head)
         if getattr(model, "pool_scorer", None) is not None:
             hooks.add("pool_scorer_out", model.pool_scorer)
-        hooks.add("beta_fc_out", model.beta_fc)
 
         pack = infer_one(model, batch, device=device, hooks=hooks)
         hooks.close()
@@ -393,9 +392,6 @@ def main():
         aux = pack["aux"]
         r_P = float(aux["r_P"].detach().cpu().view(-1)[0].item())
         r_E = float(aux["r_E"].detach().cpu().view(-1)[0].item())
-        s_P = float(aux["s_P"].detach().cpu().view(-1)[0].item())
-        s_E = float(aux["s_E"].detach().cpu().view(-1)[0].item())
-        beta = float(aux["beta"].detach().cpu().view(-1)[0].item())
 
         case_id = item["meta"]["case_id"]
         out_case_dir = os.path.join(OUT_DIR, "cases", f"case_{case_id}")
@@ -455,8 +451,6 @@ def main():
             "pred": pred,
             "thr": float(thr),
             "r_P": r_P, "r_E": r_E,
-            "s_P": s_P, "s_E": s_E,
-            "beta": beta,
             "K": int(item["meta"]["K"]),
             "Lp": int(item["meta"]["Lp"]),
             "Le": int(item["meta"]["Le"]),
@@ -473,12 +467,12 @@ def main():
                 f"{rec['case_id']},{rec['compound_id']},{rec['target_uniprot']},{rec['e3_uniprot']},"
                 f"{rec['target']},{rec['e3']},"
                 f"{rec['prob']:.8f},{rec['logit']:.8f},{rec['pred']},{rec['thr']:.4f},"
-                f"{rec['r_P']:.6f},{rec['r_E']:.6f},{rec['s_P']:.6f},{rec['s_E']:.6f},{rec['beta']:.6f},"
+                f"{rec['r_P']:.6f},{rec['r_E']:.6f},"
                 f"{rec['K']},{rec['Lp']},{rec['Le']},{rec['props_dim']},"
                 f"\"{rec['target_pt']}\",\"{rec['e3_pt']}\",{rec['maskP_src']},{rec['maskE_src']}\n"
             )
 
-        print(f"[{i+1:03d}/{len(df):03d}] {case_id} prob={prob:.4f} pred={pred} rP={r_P:.3f} rE={r_E:.3f} beta={beta:.3f}")
+        print(f"[{i+1:03d}/{len(df):03d}] {case_id} prob={prob:.4f} pred={pred} rP={r_P:.3f} rE={r_E:.3f}")
 
     print(f"[OK] summary.csv: {summary_csv}")
     print(f"[OK] per-case outputs: {os.path.join(OUT_DIR, 'cases')}")

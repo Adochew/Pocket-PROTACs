@@ -1,168 +1,165 @@
-﻿uniprot,best_pdb,best_chain,coverage,resolution,pdb,uniprot_list,chains_in_best_pdb_csv,site_id,description,n_residues,desc_score,ligand_id,ligand_score,chains_in_site,total_score,hit_best_chain,is_predicted,pocket_source,p2rank_score,p2rank_prob
-G0R7E2,5uro,A,0.977,1.701,5uro,G0R7E2,A,AC1,binding site for residue 8LD A 401,9.0,0.0,8LD,10.0,{'A'},14.5,True,0,PDBe,,
-O00444,3cok,A,0.282,2.25,3cok,O00444,A,AC5,BINDING SITE FOR RESIDUE ANP A 301,10.0,0.0,ANP,10.0,{'A'},15.0,True,0,PDBe,,
-O14744,6v0p,A,1.0,1.88,6v0p,O14744,A,AC4,binding site for residue SFG A 704,19.0,0.0,SFG,10.0,{'A'},19.5,True,0,PDBe,,
-O14965,2j4z,A,0.754,2.0,2j4z,O14965,A,AC4,BINDING SITE FOR RESIDUE 626 B 1395,16.0,0.0,626,10.0,"{'A', 'B'}",18.0,True,0,PDBe,,
-O15164,4ybm,A,0.174,1.46,4ybm,O15164,A,AC5,BINDING SITE FOR RESIDUE 4BJ,18.0,0.0,,0.0,"{'A', 'B'}",9.0,True,0,PDBe,,
-O15379,4a69,A,0.879,2.06,4a69,O15379,A,BC4,BINDING SITE FOR RESIDUE I0P C 501,21.0,0.0,I0P,10.0,"{'C', 'A', 'B'}",20.5,True,0,PDBe,,
-O43924,4jv8,B,1.0,1.45,4jv8,O43924,B,AC1,BINDING SITE FOR RESIDUE 1M1 B 201,11.0,0.0,1M1,10.0,{'B'},15.5,True,0,PDBe,,
-O60885,6dne,A,0.319,2.958,6dne,O60885,A,AC1,binding site for residue H1V A 501,20.0,0.0,H1V,10.0,"{'A', 'B'}",20.0,True,0,PDBe,,
-O75608,5sym,A,1.0,1.55,5sym,O75608,A,AC1,binding site for residue 71Q A 301,15.0,0.0,71Q,10.0,{'A'},17.5,True,0,PDBe,,
-P00338,5w8j,A,1.0,1.55,5w8j,P00338,A,AC1,binding site for residue 9Y7 A 501,17.0,0.0,9Y7,10.0,{'A'},18.5,True,0,PDBe,,
-P00918,3k34,A,1.0,0.9,3k34,P00918,A,AC3,BINDING SITE FOR RESIDUE SUA A 1003,12.0,0.0,SUA,10.0,{'A'},16.0,True,0,PDBe,,
-P03372,2ocf,A,0.501,2.95,2ocf,P03372,A,AC1,BINDING SITE FOR RESIDUE EST A 596,7.0,0.0,EST,10.0,{'A'},13.5,True,0,PDBe,,
-P04035,1dqa,A,0.523,2.0,1dqa,P04035,A,AC1,BINDING SITE FOR RESIDUE COA A 101,23.0,10.0,COA,50.0,"{'A', 'B'}",71.5,True,0,PDBe,,
-P06493,6gu2,A,1.0,2.0,6gu2,P06493,A,AC1,binding site for residue F9Z A 301,12.0,0.0,F9Z,10.0,{'A'},16.0,True,0,PDBe,,
-P09874,4dqy,C,0.49,3.25,4dqy,P09874,C,AC3,BINDING SITE FOR RESIDUE EDO C 1101,5.0,0.0,EDO,10.0,{'C'},12.5,True,0,PDBe,,
-P10275,5cj6,A,0.303,2.07,5cj6,P10275,A,AC1,BINDING SITE FOR RESIDUE 51Y,9.0,0.0,,0.0,{'A'},4.5,True,0,PDBe,,
-P14902,4u72,A,1.0,2.0,4u72,P14902,A,AC1,binding site for residue HEM A 501,22.0,0.0,HEM,10.0,{'A'},21.0,True,0,PDBe,,
-P15170,5lzt,JJ,1.0,3.65,5lzt,P15170,jj,BI4,binding site for residue GCP jj 700,24.0,0.0,GCP,10.0,{'JJ'},22.0,True,0,PDBe,,
-P15559,5fuq,A,1.0,2.04,5fuq,P15559,A,AC1,BINDING SITE FOR RESIDUE FAD B 1274,33.0,10.0,FAD,50.0,"{'A', 'B'}",76.5,True,0,PDBe,,
-P21802,6v6q,A,0.511,2.46,6v6q,P21802,A,AC1,binding site for residue ACP A 901,16.0,0.0,ACP,10.0,{'A'},18.0,True,0,PDBe,,
-P24941,6q4g,A,1.0,0.98,6q4g,P24941,A,AC1,binding site for residue HJK A 301,17.0,0.0,HJK,10.0,{'A'},18.5,True,0,PDBe,,
-P25440,4uyg,A,0.17,2.5,4uyg,P25440,A,AC1,BINDING SITE FOR RESIDUE 73B A 1456,8.0,0.0,73B,10.0,{'A'},14.0,True,0,PDBe,,
-P26447,4cfr,A,1.0,1.4,4cfr,P26447,A,AC1,BINDING SITE FOR RESIDUE CA A 1096,6.0,0.0,CA,-100.0,{'A'},-97.0,True,0,PDBe,,
-P27361,4qtb,A,1.0,1.4,4qtb,P27361,A,BC9,BINDING SITE FOR RESIDUE 38Z A 418,21.0,0.0,38Z,10.0,{'A'},20.5,True,0,PDBe,,
-P29597,4oli,A,0.524,2.8,4oli,P29597,A,AC2,BINDING SITE FOR RESIDUE 2TT A 1202,12.0,0.0,2TT,10.0,{'A'},16.0,True,0,PDBe,,
-P30530,5u6b,A,0.351,2.84,5u6b,P30530,A,AC1,BINDING SITE FOR RESIDUE 7YS,14.0,0.0,,0.0,{'A'},7.0,True,0,PDBe,,
-P33981,6gvj,A,0.477,2.41,6gvj,P33981,A,AC4,binding site for residue GOL A 904,7.0,0.0,GOL,10.0,{'A'},13.5,True,0,PDBe,,
-P35613,7cko,B,0.676,2.95,7cko,P35613,B,AC1,binding site for residue G5L A 601,9.0,0.0,G5L,10.0,{'A'},14.5,False,0,PDBe,,
-P36507,1s9i,A,0.865,3.2,1s9i,P36507,A,AC3,BINDING SITE FOR RESIDUE ATP A 535,18.0,10.0,ATP,50.0,{'A'},69.0,True,0,PDBe,,
-P41182,6xmx,A,0.504,3.7,6xmx,P41182,A,AC1,binding site for residue U52 A 401,13.0,0.0,U52,10.0,"{'A', 'B', 'E'}",16.5,True,0,PDBe,,
-P42226,4y5u,A,0.645,2.708,4y5u,P42226,A,AC1,binding site for residue NI A 701,5.0,0.0,NI,-100.0,"{'A', 'B'}",-97.5,True,0,PDBe,,
-P42336,4jps,A,1.0,2.2,4jps,P42336,A,AC2,BINDING SITE FOR RESIDUE 1LT A 1102,14.0,0.0,1LT,10.0,{'A'},17.0,True,0,PDBe,,
-P49841,1j1b,A,1.0,1.8,1j1b,P49841,A,AC1,BINDING SITE FOR RESIDUE ANP A 430,22.0,0.0,ANP,10.0,{'A'},21.0,True,0,PDBe,,
-P51532,6lth,I,1.0,3.0,6lth,P51532,I,AC1,binding site for residue ZN L 2301,4.0,0.0,ZN,-100.0,{'L'},-98.0,False,0,PDBe,,
-P51617,6bfn,A,0.473,2.26,6bfn,P51617,A,AC2,binding site for residue DL1 B 601,11.0,0.0,DL1,10.0,"{'A', 'B'}",15.5,True,0,PDBe,,
-P52333,3lxl,A,0.284,1.74,3lxl,P52333,A,AC1,BINDING SITE FOR RESIDUE IZA A 1,13.0,0.0,IZA,10.0,{'A'},16.5,True,0,PDBe,,
-P52789,5hex,A,0.983,2.734,5hex,P52789,A,AC1,BINDING SITE FOR RESIDUE 604,15.0,0.0,,0.0,{'A'},7.5,True,0,PDBe,,
-P53350,2owb,A,0.552,2.1,2owb,P53350,A,AC4,BINDING SITE FOR RESIDUE 626 A 500,17.0,0.0,626,10.0,{'A'},18.5,True,0,PDBe,,
-P56524,2vqm,A,0.378,1.8,2vqm,P56524,A,AC3,BINDING SITE FOR RESIDUE HA3,16.0,0.0,,0.0,{'A'},8.0,True,0,PDBe,,
-P61964,7bed,A,1.0,1.26,7bed,P61964,A,AC1,binding site for residue SO4 A 401,6.0,0.0,SO4,10.0,{'A'},13.0,True,0,PDBe,,
-Q00534,1blx,A,1.0,1.9,1blx,Q00534,A,CAB,CALCIUM BINDING SITE,2.0,0.0,,0.0,{'A'},1.0,True,0,PDBe,,
-Q00535,3o0g,A,1.0,1.95,3o0g,Q00535,A,AC1,BINDING SITE FOR RESIDUE 3O0 B 293,11.0,0.0,3O0,10.0,{'B'},15.5,False,0,PDBe,,
-Q06124,4gwf,A,0.909,2.1,4gwf,Q06124,A,AC8,BINDING SITE FOR RESIDUE PGE A 609,10.0,0.0,PGE,10.0,{'A'},15.0,True,0,PDBe,,
-Q06187,6vxq,A,0.439,1.4,6vxq,Q06187,A,AC2,binding site for residue RQS A 702,13.0,0.0,RQS,10.0,{'A'},16.5,True,0,PDBe,,
-Q06418,1rhf,A,0.214,1.96,1rhf,Q06418,A,AC5,BINDING SITE FOR RESIDUE ACT A 305,8.0,0.0,ACT,10.0,"{'A', 'B'}",14.0,True,0,PDBe,,
-Q12830,2ri7,A,0.055,1.45,2ri7,Q12830,A,AC3,BINDING SITE FOR RESIDUE GOL A 503,5.0,0.0,GOL,10.0,{'A'},12.5,True,0,PDBe,,
-Q12866,7aaz,A,0.301,1.855,7aaz,Q12866,A,AC1,binding site for residue R6K A 901,20.0,0.0,R6K,10.0,{'A'},20.0,True,0,PDBe,,
-Q13155,5a1n,B,0.722,2.1,5a1n,Q13155,B,AC2,BINDING SITE FOR RESIDUE GOL B 1322,3.0,0.0,GOL,10.0,{'B'},11.5,True,0,PDBe,,
-Q13164,4ic7,A,0.528,2.6,4ic7,Q13164,A,AC1,BINDING SITE FOR RESIDUE ANP A 501,13.0,0.0,ANP,10.0,{'A'},16.5,True,0,PDBe,,
-Q13489,2uvl,A,0.159,1.91,2uvl,Q13489,A,AC1,BINDING SITE FOR RESIDUE ZN A 1336,4.0,0.0,ZN,-100.0,{'A'},-98.0,True,0,PDBe,,
-Q13490,3t6p,A,0.557,1.897,3t6p,Q13490,A,AC1,BINDING SITE FOR RESIDUE ZN A 1001,4.0,0.0,ZN,-100.0,{'A'},-98.0,True,0,PDBe,,
-Q13547,4bkx,B,1.0,3.0,4bkx,Q13547,B,AC2,BINDING SITE FOR RESIDUE ACT B 601,8.0,0.0,ACT,10.0,{'B'},14.0,True,0,PDBe,,
-Q13882,6cz4,A,0.581,1.5,6cz4,Q13882,A,AC1,binding site for residue FKY A 9001,20.0,0.0,FKY,10.0,{'A'},20.0,True,0,PDBe,,
-Q14004,5efq,A,0.229,2.0,5efq,Q14004,A,AC1,binding site for residue ADP A 1101,23.0,10.0,ADP,50.0,{'A'},71.5,True,0,PDBe,,
-Q15418,3rny,A,0.444,2.7,3rny,Q15418,A,AC1,BINDING SITE FOR RESIDUE NA A 1,5.0,0.0,,-100.0,{'A'},-97.5,True,0,PDBe,,
-Q15759,3gc9,A,1.0,2.05,3gc9,Q15759,A,AC2,BINDING SITE FOR RESIDUE B45 A 365,17.0,0.0,B45,10.0,{'A'},18.5,True,0,PDBe,,
-Q15910,5hyn,A,1.0,2.95,5hyn,Q15910,A,AC9,binding site for residue SAH A 1009,15.0,0.0,SAH,50.0,{'A'},57.5,True,0,PDBe,,
-Q16288,6kzd,A,0.386,1.708,6kzd,Q16288,A,AC1,binding site for residue DZ6 A 901,18.0,0.0,DZ6,10.0,{'A'},19.0,True,0,PDBe,,
-Q16678,3pm0,A,0.908,2.7,3pm0,Q16678,A,AC1,BINDING SITE FOR RESIDUE HEM A 900,25.0,0.0,HEM,10.0,{'A'},22.5,True,0,PDBe,,
-Q460N5,4d86,A,0.229,2.0,4d86,Q460N5,A,AC2,BINDING SITE FOR RESIDUE ADP A 1202,19.0,10.0,ADP,50.0,{'A'},69.5,True,0,PDBe,,
-Q86X55,2y1w,A,0.572,2.1,2y1w,Q86X55,A,AC1,BINDING SITE FOR RESIDUE SFG A 1001,25.0,0.0,SFG,10.0,{'A'},22.5,True,0,PDBe,,
-Q8IXJ6,5fyq,A,0.915,3.0,5fyq,Q8IXJ6,A,AC2,BINDING SITE FOR RESIDUE SO4 A 1357,5.0,0.0,SO4,10.0,{'A'},12.5,True,0,PDBe,,
-Q92830,1z4r,A,0.198,1.74,1z4r,Q92830,A,AC1,BINDING SITE FOR RESIDUE ACO A 401,34.0,0.0,ACO,10.0,{'A'},27.0,True,0,PDBe,,
-Q92831,1cm0,A,0.202,2.3,1cm0,Q92831,A,AC2,BINDING SITE FOR RESIDUE COA A 701,21.0,10.0,COA,50.0,{'A'},70.5,True,0,PDBe,,
-Q92918,7kac,A,0.383,1.85,7kac,Q92918,A,AC1,binding site for residue W9D A 401,14.0,0.0,W9D,10.0,{'A'},17.0,True,0,PDBe,,
-Q96BR1,6edx,A,0.234,2.009,6edx,Q96BR1,A,AC1,binding site for residue GOL A 201,7.0,0.0,GOL,10.0,{'A'},13.5,True,0,PDBe,,
-Q96C86,1st0,A,1.0,1.9,1st0,Q96C86,A,AC4,BINDING SITE FOR RESIDUE GTG A 651,34.0,0.0,GTG,10.0,"{'A', 'B'}",27.0,True,0,PDBe,,
-Q96RR4,6cmj,A,0.514,2.4,6cmj,Q96RR4,A,AC1,BINDING SITE FOR RESIDUE F6J,15.0,0.0,,0.0,{'A'},7.5,True,0,PDBe,,
-Q9BV86,5cvd,A,1.0,1.3,5cvd,Q9BV86,A,AC1,binding site for residue SAH A 301,22.0,0.0,SAH,50.0,"{'D', 'A'}",61.0,True,0,PDBe,,
-Q9BY41,5dc8,A,1.0,1.3,5dc8,Q9BY41,A,AC7,binding site for residue GOL B 404,6.0,0.0,GOL,10.0,"{'A', 'B'}",13.0,True,0,PDBe,,
-Q9H8M2,5twx,A,0.196,2.55,5twx,Q9H8M2,A,AC4,binding site for residues 7P7 A 4000 and 7P7 C 4000,29.0,0.0,,0.0,"{'C', 'A', 'B'}",14.5,True,0,PDBe,,
-Q9NYV4,4nst,A,0.235,2.2,4nst,Q9NYV4,A,AC1,BINDING SITE FOR RESIDUE ADP A 1101,23.0,10.0,ADP,50.0,{'A'},71.5,True,0,PDBe,,
-Q9NZQ7,4z18,A,0.813,1.952,4z18,Q9NZQ7,A,AC1,binding site for residue CL A 301,4.0,0.0,CL,-100.0,{'A'},-98.0,True,0,PDBe,,
-Q9Y243,2x18,A,0.246,1.46,2x18,Q9Y243,A,AC1,BINDING SITE FOR RESIDUE EPE A 500,6.0,0.0,EPE,10.0,{'A'},13.0,True,0,PDBe,,
-Q9Y616,6ziw,I,0.529,2.18,6ziw,Q9Y616,I,AC1,binding site for residue AGS I 501,14.0,0.0,AGS,10.0,{'I'},17.0,True,0,PDBe,,
-O15264,8x23,A,0.964,1.5,8x23,,,PR1,P2Rank predicted pocket rank=1 (score=18.74) (prob=0.829),23.0,,,,{'A'},113.14,,1,P2Rank,18.74,0.829
-O43353,8aza,A,0.587,3.15,8aza,,,PR1,P2Rank predicted pocket rank=1 (score=28.79) (prob=0.927),48.0,,,,"{'A', 'B'}",145.49,,1,P2Rank,28.79,0.927
-O60674,4z32,A,0.429,3.04,4z32,,,PR10,P2Rank predicted pocket rank=10 (score=22.27) (prob=0.879),30.0,,,,{'A'},125.17,,1,P2Rank,22.27,0.879
-O60760,7jr8,A,1.0,1.13,7jr8,,,PR1,P2Rank predicted pocket rank=1 (score=43.96) (prob=0.971),37.0,,,,"{'A', 'B'}",159.56,,1,P2Rank,43.96,0.971
-O75530,8vmi,A,1.0,3.1,8vmi,,,PR2,P2Rank predicted pocket rank=2 (score=30.94) (prob=0.937),30.0,,,,"{'C', 'A'}",139.64,,1,P2Rank,30.94,0.937
-O75533,7q4o,A,1.0,2.1,7q4o,,,PR2,P2Rank predicted pocket rank=2 (score=17.17) (prob=0.797),21.0,,,,"{'A', 'G'}",107.37,,1,P2Rank,17.17,0.797
-O96013,5upl,A,0.719,3.003,5upl,,,PR1,P2Rank predicted pocket rank=1 (score=10.12) (prob=0.544),23.0,,,,{'A'},76.02000000000001,,1,P2Rank,10.12,0.544
-O96028,7cro,I,0.516,3.75,7cro,,,PR1,P2Rank predicted pocket rank=1 (score=13.43) (prob=0.686),24.0,,,,"{'I', 'M'}",94.03,,1,P2Rank,13.43,0.686
-P00533,7syd,A,1.0,3.1,7syd,,,PR2,P2Rank predicted pocket rank=2 (score=13.3) (prob=0.681),30.0,,,,"{'C', 'A'}",96.4,,1,P2Rank,13.3,0.681
-P01116,7vvb,A,1.0,1.7,7vvb,,,PR1,P2Rank predicted pocket rank=1 (score=13.03) (prob=0.672),22.0,,,,{'A'},91.23,,1,P2Rank,13.03,0.672
-P03436,6bkm,B,0.316,2.2,6bkm,,,PR1,P2Rank predicted pocket rank=1 (score=10.92) (prob=0.586),18.0,,,,"{'B', 'E', 'F', 'C', 'A', 'D'}",78.52,,1,P2Rank,10.92,0.586
-P04629,7n3t,A,0.454,1.84,7n3t,,,PR1,P2Rank predicted pocket rank=1 (score=24.58) (prob=0.9),24.0,,,,"{'C', 'A', 'B'}",126.58,,1,P2Rank,24.58,0.9
-P07195,8s88,A,1.0,2.07,8s88,,,PR1,P2Rank predicted pocket rank=1 (score=39.35) (prob=0.962),40.0,,,,"{'H', 'A', 'G', 'B'}",155.55,,1,P2Rank,39.35,0.962
-P07437,7ttt,A,1.0,2.9,7ttt,,,PR10,P2Rank predicted pocket rank=10 (score=19.36) (prob=0.838),27.0,,,,{'A'},116.66,,1,P2Rank,19.36,0.838
-P07900,7krj,A,1.0,2.56,7krj,,,PR2,P2Rank predicted pocket rank=2 (score=25.16) (prob=0.904),34.0,,,,{'A'},132.56,,1,P2Rank,25.16,0.904
-P08581,7mo9,E,1.0,4.0,7mo9,,,PR2,P2Rank predicted pocket rank=2 (score=7.2) (prob=0.375),17.0,,,,{'E'},53.2,,1,P2Rank,7.2,0.375
-P0DTD1,8yb5,A,0.274,4.2,8yb5,,,PR1,P2Rank predicted pocket rank=1 (score=8.46) (prob=0.451),18.0,,,,"{'C', 'A'}",62.56,,1,P2Rank,8.46,0.451
-P10415,5jsn,A,0.866,2.1,5jsn,,,PR3,P2Rank predicted pocket rank=3 (score=2.36) (prob=0.062),10.0,,,,{'A'},13.56,,1,P2Rank,2.36,0.062
-P10636,9pgo,A,1.0,2.29,9pgo,,,PR1,P2Rank predicted pocket rank=1 (score=24.03) (prob=0.895),23.0,,,,"{'B', 'E', 'F', 'C', 'A', 'D'}",125.03,,1,P2Rank,24.03,0.895
-P11362,8jqi,B,1.0,4.1,8jqi,,,PR4,P2Rank predicted pocket rank=4 (score=9.36) (prob=0.503),19.0,,,,{'B'},69.16,,1,P2Rank,9.36,0.503
-P11474,3d24,A,0.548,2.11,3d24,,,PR1,P2Rank predicted pocket rank=1 (score=5.03) (prob=0.229),18.0,,,,{'A'},36.93000000000001,,1,P2Rank,5.03,0.229
-P11802,3g33,A,1.0,3.0,3g33,,,PR2,P2Rank predicted pocket rank=2 (score=6.41) (prob=0.323),16.0,,,,{'A'},46.71000000000001,,1,P2Rank,6.41,0.323
-P14174,9jit,A,1.0,1.08,9jit,,,PR1,P2Rank predicted pocket rank=1 (score=72.87) (prob=0.992),46.0,,,,"{'C', 'A', 'B'}",195.07,,1,P2Rank,72.87,0.992
-P14625,9n9j,y3,1.0,3.2,9n9j,,,PR1,P2Rank predicted pocket rank=1 (score=37.19) (prob=0.957),38.0,,,,"{'y3', 'I'}",151.89,,1,P2Rank,37.19,0.957
-P14679,7rk7,C,0.018,2.54,7rk7,,,PR2,P2Rank predicted pocket rank=2 (score=4.93) (prob=0.222),16.0,,,,"{'C', 'A', 'D'}",35.129999999999995,,1,P2Rank,4.93,0.222
-P15056,8vys,A,1.0,3.06,8vys,,,PR1,P2Rank predicted pocket rank=1 (score=25.4) (prob=0.906),25.0,,,,{'A'},128.5,,1,P2Rank,25.4,0.906
-P16591,2kk6,A,0.128,,2kk6,,,PR1,P2Rank predicted pocket rank=1 (score=1.39) (prob=0.017),7.0,,,,{'A'},6.59,,1,P2Rank,1.39,0.017
-P17706,7f5n,A,0.757,1.93,7f5n,,,PR1,P2Rank predicted pocket rank=1 (score=16.98) (prob=0.792),27.0,,,,"{'C', 'A'}",109.68,,1,P2Rank,16.98,0.792
-P18031,1a5y,A,0.759,2.5,1a5y,,,PR1,P2Rank predicted pocket rank=1 (score=5.31) (prob=0.25),10.0,,,,{'A'},35.31,,1,P2Rank,5.31,0.25
-P22736,2qw4,A,0.421,2.8,2qw4,,,PR3,P2Rank predicted pocket rank=3 (score=4.12) (prob=0.166),10.0,,,,{'A'},25.72,,1,P2Rank,4.12,0.166
-P23458,5l04,A,0.474,2.1,5l04,,,PR1,P2Rank predicted pocket rank=1 (score=29.57) (prob=0.932),39.0,,,,{'A'},142.27,,1,P2Rank,29.57,0.932
-P30291,8bju,A,0.441,1.53,8bju,,,PR1,P2Rank predicted pocket rank=1 (score=36.47) (prob=0.956),38.0,,,,{'A'},151.07,,1,P2Rank,36.47,0.956
-P31749,7nh5,A,0.927,1.9,7nh5,,,PR1,P2Rank predicted pocket rank=1 (score=25.86) (prob=0.909),45.0,,,,{'A'},139.26,,1,P2Rank,25.86,0.909
-P31751,8q61,A,1.0,2.32,8q61,,,PR1,P2Rank predicted pocket rank=1 (score=13.52) (prob=0.689),20.0,,,,{'A'},92.42,,1,P2Rank,13.52,0.689
-P35348,7ym8,A,0.723,2.92,7ym8,,,PR1,P2Rank predicted pocket rank=1 (score=31.84) (prob=0.941),25.0,,,,{'A'},138.44,,1,P2Rank,31.84,0.941
-P35968,3v2a,R,0.557,3.204,3v2a,,,PR1,P2Rank predicted pocket rank=1 (score=4.19) (prob=0.171),13.0,,,,"{'R', 'A'}",27.790000000000003,,1,P2Rank,4.19,0.171
-P36888,7qdp,E,0.533,3.691,7qdp,,,PR2,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),16.0,,,,"{'E', 'A'}",81.67,,1,P2Rank,11.67,0.62
-P36969,9j6l,A,0.873,,9j6l,,,PR1,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.133),10.0,,,,{'A'},21.87,,1,P2Rank,3.57,0.133
-P37268,3vj8,A,0.815,1.52,3vj8,,,PR1,P2Rank predicted pocket rank=1 (score=34.46) (prob=0.95),36.0,,,,{'A'},147.46,,1,P2Rank,34.46,0.95
-P37840,9euu,A,1.0,1.93,9euu,,,PR1,P2Rank predicted pocket rank=1 (score=69.89) (prob=0.991),60.0,,,,"{'J', 'L', 'I', 'E', 'K', 'C', 'A', 'G', 'M'}",198.99,,1,P2Rank,69.89,0.991
-P40337,8qvu,B,1.0,2.24,8qvu,,,PR1,P2Rank predicted pocket rank=1 (score=18.82) (prob=0.831),27.0,,,,"{'A', 'B'}",115.42,,1,P2Rank,18.82,0.831
-P40763,6tlc,A,0.774,2.9,6tlc,,,PR1,P2Rank predicted pocket rank=1 (score=3.3) (prob=0.116),12.0,,,,{'A'},20.9,,1,P2Rank,3.3,0.116
-P42229,7ubt,A,0.718,2.352,7ubt,,,PR1,P2Rank predicted pocket rank=1 (score=6.41) (prob=0.323),17.0,,,,{'A'},47.21000000000001,,1,P2Rank,6.41,0.323
-P42345,8era,A,1.0,2.86,8era,,,PR1,P2Rank predicted pocket rank=1 (score=16.04) (prob=0.769),21.0,,,,"{'A', 'B'}",103.44,,1,P2Rank,16.04,0.769
-P43490,8dsc,A,1.0,1.321,8dsc,,,PR1,P2Rank predicted pocket rank=1 (score=85.17) (prob=0.995),58.0,,,,"{'A', 'B'}",213.67,,1,P2Rank,85.17,0.995
-P49336,8tq2,A,1.0,3.8,8tq2,,,PR1,P2Rank predicted pocket rank=1 (score=13.75) (prob=0.698),22.0,,,,{'A'},94.55,,1,P2Rank,13.75,0.698
-P49840,7sxf,A,0.712,1.94,7sxf,,,PR1,P2Rank predicted pocket rank=1 (score=11.56) (prob=0.616),16.0,,,,{'A'},81.16,,1,P2Rank,11.56,0.616
-P50750,4ec9,A,0.997,3.21,4ec9,,,PR1,P2Rank predicted pocket rank=1 (score=9.52) (prob=0.512),18.0,,,,{'A'},69.72,,1,P2Rank,9.52,0.512
-P51531,9ayq,A,0.405,2.9,9ayq,,,PR2,P2Rank predicted pocket rank=2 (score=20.36) (prob=0.854),29.0,,,,{'A'},120.26,,1,P2Rank,20.36,0.854
-P51692,6mbz,A,0.722,3.21,6mbz,,,PR2,P2Rank predicted pocket rank=2 (score=3.97) (prob=0.157),13.0,,,,{'A'},26.17,,1,P2Rank,3.97,0.157
-P62937,9e3s,C,1.0,1.08,9e3s,,,PR1,P2Rank predicted pocket rank=1 (score=29.92) (prob=0.933),33.0,,,,"{'C', 'B'}",139.72000000000003,,1,P2Rank,29.92,0.933
-P62942,8x6p,A,1.0,1.05,8x6p,,,PR1,P2Rank predicted pocket rank=1 (score=7.12) (prob=0.37),15.0,,,,{'A'},51.62,,1,P2Rank,7.12,0.37
-P98170,1i4o,C,0.284,2.4,1i4o,,,PR2,P2Rank predicted pocket rank=2 (score=3.21) (prob=0.11),10.0,,,,"{'C', 'A'}",19.21,,1,P2Rank,3.21,0.11
-Q00987,8bgu,F,1.0,4.1,8bgu,,,PR6,P2Rank predicted pocket rank=6 (score=1.21) (prob=0.011),13.0,,,,"{'B', 'F'}",8.809999999999999,,1,P2Rank,1.21,0.011
-Q02750,9ay7,B,1.0,2.41,9ay7,,,PR1,P2Rank predicted pocket rank=1 (score=25.74) (prob=0.908),33.0,,,,"{'A', 'B'}",133.04,,1,P2Rank,25.74,0.908
-Q03111,8pji,A,0.265,1.7,8pji,,,PR1,P2Rank predicted pocket rank=1 (score=2.13) (prob=0.049),8.0,,,,{'A'},11.03,,1,P2Rank,2.13,0.049
-Q05397,4ny0,A,0.356,2.8,4ny0,,,PR1,P2Rank predicted pocket rank=1 (score=7.47) (prob=0.392),18.0,,,,"{'A', 'D'}",55.67,,1,P2Rank,7.47,0.392
-Q07817,8fy0,D,0.91,2.94,8fy0,,,PR1,P2Rank predicted pocket rank=1 (score=10.45) (prob=0.562),12.0,,,,{'D'},72.65,,1,P2Rank,10.45,0.562
-Q07820,5jsb,A,0.511,2.74,5jsb,,,PR2,P2Rank predicted pocket rank=2 (score=11.65) (prob=0.62),21.0,,,,"{'H', 'A', 'G'}",84.15,,1,P2Rank,11.65,0.62
-Q07889,3ksy,A,0.787,3.178,3ksy,,,PR1,P2Rank predicted pocket rank=1 (score=16.27) (prob=0.775),22.0,,,,{'A'},104.77,,1,P2Rank,16.27,0.775
-Q08881,9nwx,A,0.431,1.348,9nwx,,,PR1,P2Rank predicted pocket rank=1 (score=35.25) (prob=0.952),33.0,,,,{'A'},146.95,,1,P2Rank,35.25,0.952
-Q09472,8hag,K,0.327,3.2,8hag,,,PR1,P2Rank predicted pocket rank=1 (score=18.48) (prob=0.823),26.0,,,,{'K'},113.78,,1,P2Rank,18.48,0.823
-Q12834,9i69,A,1.0,1.463,9i69,,,PR1,P2Rank predicted pocket rank=1 (score=16.39) (prob=0.778),36.0,,,,{'A'},112.19,,1,P2Rank,16.39,0.778
-Q13153,3q52,A,0.547,1.801,3q52,,,PR1,P2Rank predicted pocket rank=1 (score=10.33) (prob=0.555),19.0,,,,{'A'},75.33000000000001,,1,P2Rank,10.33,0.555
-Q13177,9m41,A,1.0,3.02,9m41,,,PR2,P2Rank predicted pocket rank=2 (score=5.76) (prob=0.28),9.0,,,,{'A'},38.260000000000005,,1,P2Rank,5.76,0.28
-Q14145,6wcq,C,1.0,8.5,6wcq,,,PR1,P2Rank predicted pocket rank=1 (score=39.23) (prob=0.961),39.0,,,,"{'C', 'B'}",154.82999999999998,,1,P2Rank,39.23,0.961
-Q14289,4eku,A,0.386,3.25,4eku,,,PR1,P2Rank predicted pocket rank=1 (score=10.38) (prob=0.557),14.0,,,,{'A'},73.08,,1,P2Rank,10.38,0.557
-Q15022,8vmi,L,1.0,3.1,8vmi,,,PR5,P2Rank predicted pocket rank=5 (score=11.72) (prob=0.622),22.0,,,,"{'L', 'T', 'N'}",84.92,,1,P2Rank,11.72,0.622
-Q15059,2yw5,A,0.18,,2yw5,,,PR1,P2Rank predicted pocket rank=1 (score=11.17) (prob=0.599),14.0,,,,{'A'},78.07,,1,P2Rank,11.17,0.599
-Q16539,3oef,X,1.0,1.6,3oef,,,PR1,P2Rank predicted pocket rank=1 (score=16.58) (prob=0.781),23.0,,,,{'X'},106.18,,1,P2Rank,16.58,0.781
-Q5S007,8tze,A,1.0,2.9,8tze,,,PR1,P2Rank predicted pocket rank=1 (score=14.11) (prob=0.712),20.0,,,,{'A'},95.31,,1,P2Rank,14.11,0.712
-Q86U86,7y8r,U,0.937,4.4,7y8r,,,PR26,P2Rank predicted pocket rank=26 (score=6.66) (prob=0.338),10.0,,,,"{'O', 'U', 'L', 'V', 'N'}",45.46000000000001,,1,P2Rank,6.66,0.338
-Q86WV6,8ywb,A,1.0,2.49,8ywb,,,PR1,P2Rank predicted pocket rank=1 (score=2.51) (prob=0.07),10.0,,,,"{'A', 'B', 'D'}",14.510000000000002,,1,P2Rank,2.51,0.07
-Q8N4E7,7o63,A,0.752,1.16,7o63,,,PR1,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.132),9.0,,,,{'A'},21.27,,1,P2Rank,3.57,0.132
-Q8NB16,6lk5,A,1.0,2.5,6lk5,,,PR1,P2Rank predicted pocket rank=1 (score=8.41) (prob=0.449),19.0,,,,{'A'},62.81,,1,P2Rank,8.41,0.449
-Q8TBX8,2gk9,A,0.926,2.8,2gk9,,,PR3,P2Rank predicted pocket rank=3 (score=9.98) (prob=0.537),23.0,,,,{'A'},75.18,,1,P2Rank,9.98,0.537
-Q92769,7zzp,A,1.0,1.52,7zzp,,,PR1,P2Rank predicted pocket rank=1 (score=18.45) (prob=0.823),27.0,,,,"{'A', 'B'}",114.25,,1,P2Rank,18.45,0.823
-Q92793,8han,K,0.324,4.2,8han,,,PR1,P2Rank predicted pocket rank=1 (score=16.42) (prob=0.778),25.0,,,,{'K'},106.72,,1,P2Rank,16.42,0.778
-Q93009,9k2w,A,1.0,3.54,9k2w,,,PR2,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),27.0,,,,"{'A', 'B'}",87.17,,1,P2Rank,11.67,0.62
-Q96SW2,8tnq,B,1.0,2.41,8tnq,,,PR2,P2Rank predicted pocket rank=2 (score=17.67) (prob=0.806),33.0,,,,"{'A', 'B'}",114.77,,1,P2Rank,17.67,0.806
-Q9BXF3,8ru1,A,0.077,1.66,8ru1,,,PR1,P2Rank predicted pocket rank=1 (score=18.21) (prob=0.817),29.0,,,,"{'C', 'A', 'D'}",114.41,,1,P2Rank,18.21,0.817
-Q9BZ95,7crq,I,0.527,3.15,7crq,,,PR3,P2Rank predicted pocket rank=3 (score=7.3) (prob=0.381),21.0,,,,"{'I', 'M'}",55.9,,1,P2Rank,7.3,0.381
-Q9NPI1,7vdv,T,1.0,3.4,7vdv,,,PR2,P2Rank predicted pocket rank=2 (score=18.57) (prob=0.825),34.0,,,,"{'Y', 'T', 'Q', 'A', 'Z'}",118.07,,1,P2Rank,18.57,0.825
-Q9NTG7,8bbk,A,1.0,3.27,8bbk,,,PR6,P2Rank predicted pocket rank=6 (score=9.54) (prob=0.513),18.0,,,,"{'A', 'G'}",69.84,,1,P2Rank,9.54,0.513
-Q9NWZ3,8dks,A,1.0,2.45,8dks,,,PR1,P2Rank predicted pocket rank=1 (score=16.26) (prob=0.775),26.0,,,,"{'A', 'B'}",106.76,,1,P2Rank,16.26,0.775
-Q9NXF7,8g46,B,1.0,2.2,8g46,,,PR1,P2Rank predicted pocket rank=1 (score=19.62) (prob=0.842),26.0,,,,"{'C', 'B'}",116.82,,1,P2Rank,19.62,0.842
-Q9UBN7,5edu,A,0.294,2.79,5edu,,,PR2,P2Rank predicted pocket rank=2 (score=28.22) (prob=0.924),23.0,,,,{'A'},132.12,,1,P2Rank,28.22,0.924
-Q9UGN5,6x0l,P,0.978,3.9,6x0l,,,PR1,P2Rank predicted pocket rank=1 (score=41.31) (prob=0.966),58.0,,,,"{'O', 'P'}",166.91,,1,P2Rank,41.31,0.966
-Q9UK73,8wqf,F,1.0,3.27,8wqf,,,PR7,P2Rank predicted pocket rank=7 (score=7.58) (prob=0.4),23.0,,,,"{'A', 'G', 'F'}",59.08,,1,P2Rank,7.58,0.4
-Q9UM73,7nx3,A,0.239,2.81,7nx3,,,PR2,P2Rank predicted pocket rank=2 (score=7.18) (prob=0.373),13.0,,,,"{'C', 'A'}",50.98,,1,P2Rank,7.18,0.373
-Q9Y2I7,7k2v,A,0.208,6.6,7k2v,,,PR1,P2Rank predicted pocket rank=1 (score=39.1) (prob=0.961),51.0,,,,{'A'},160.7,,1,P2Rank,39.1,0.961
-Q9Y4B6,7v7c,A,1.0,3.7,7v7c,,,PR8,P2Rank predicted pocket rank=8 (score=14.96) (prob=0.74),27.0,,,,"{'C', 'A'}",102.46,,1,P2Rank,14.96,0.74
+﻿uniprot,best_pdb,best_chain,coverage,resolution,pdb,uniprot_list,chains_in_best_pdb_csv,site_id,description,n_residues,desc_score,ligand_id,ligand_score,chains_in_site,total_score,hit_best_chain,pocket_source,p2rank_score,p2rank_prob,is_predicted,candidate_count,original_site_ids
+G0R7E2,5uro,A,0.977,1.701,5uro,G0R7E2,A,UNION_G0R7E2,binding site for residue 8LD A 401,9,0.0,8LD,10.0,{'A'},14.5,True,PDBe,,,0,1,PDBe:AC1
+O00444,3cok,A,0.282,2.25,3cok,O00444,A,UNION_O00444,BINDING SITE FOR RESIDUE ANP A 301,10,0.0,ANP,10.0,{'A'},15.0,True,PDBe,,,0,1,PDBe:AC5
+O14744,6v0p,A,1.0,1.88,6v0p,O14744,A,UNION_O14744,binding site for residue SFG A 704,19,0.0,SFG,10.0,{'A'},19.5,True,PDBe,,,0,1,PDBe:AC4
+O14965,2j4z,A,0.754,2.0,2j4z,O14965,A,UNION_O14965,BINDING SITE FOR RESIDUE 626 B 1395,1,0.0,626,10.0,"{'A', 'B'}",18.0,True,PDBe,,,0,1,PDBe:AC4
+O15164,4ybm,A,0.174,1.46,4ybm,O15164,A,UNION_O15164,BINDING SITE FOR RESIDUE 4BJ,10,0.0,,0.0,"{'A', 'B'}",9.0,True,PDBe,,,0,1,PDBe:AC5
+O15379,4a69,A,0.879,2.06,4a69,O15379,A,UNION_O15379,BINDING SITE FOR RESIDUE I0P C 501,10,0.0,I0P,10.0,"{'C', 'A', 'B'}",20.5,True,PDBe,,,0,1,PDBe:BC4
+O43924,4jv8,B,1.0,1.45,4jv8,O43924,B,UNION_O43924,BINDING SITE FOR RESIDUE 1M1 B 201,11,0.0,1M1,10.0,{'B'},15.5,True,PDBe,,,0,1,PDBe:AC1
+O60885,6dne,A,0.319,2.958,6dne,O60885,A,UNION_O60885,binding site for residue H1V A 501,9,0.0,H1V,10.0,"{'A', 'B'}",20.0,True,PDBe,,,0,1,PDBe:AC1
+O75608,5sym,A,1.0,1.55,5sym,O75608,A,UNION_O75608,binding site for residue 71Q A 301,15,0.0,71Q,10.0,{'A'},17.5,True,PDBe,,,0,1,PDBe:AC1
+P00338,5w8j,A,1.0,1.55,5w8j,P00338,A,UNION_P00338,binding site for residue 9Y7 A 501,16,0.0,9Y7,10.0,{'A'},18.5,True,PDBe,,,0,1,PDBe:AC1
+P00918,3k34,A,1.0,0.9,3k34,P00918,A,UNION_P00918,BINDING SITE FOR RESIDUE SUA A 1003,11,0.0,SUA,10.0,{'A'},16.0,True,PDBe,,,0,1,PDBe:AC3
+P03372,2ocf,A,0.501,2.95,2ocf,P03372,A,UNION_P03372,BINDING SITE FOR RESIDUE EST A 596,7,0.0,EST,10.0,{'A'},13.5,True,PDBe,,,0,1,PDBe:AC1
+P04035,1dqa,A,0.523,2.0,1dqa,P04035,A,UNION_P04035,BINDING SITE FOR RESIDUE COA A 101,21,10.0,COA,50.0,"{'A', 'B'}",71.5,True,PDBe,,,0,1,PDBe:AC1
+P06493,6gu2,A,1.0,2.0,6gu2,P06493,A,UNION_P06493,binding site for residue F9Z A 301,12,0.0,F9Z,10.0,{'A'},16.0,True,PDBe,,,0,1,PDBe:AC1
+P09874,4dqy,C,0.49,3.25,4dqy,P09874,C,UNION_P09874,BINDING SITE FOR RESIDUE EDO C 1101,5,0.0,EDO,10.0,{'C'},12.5,True,PDBe,,,0,1,PDBe:AC3
+P10275,5cj6,A,0.303,2.07,5cj6,P10275,A,UNION_P10275,BINDING SITE FOR RESIDUE 51Y,9,0.0,,0.0,{'A'},4.5,True,PDBe,,,0,1,PDBe:AC1
+P14902,4u72,A,1.0,2.0,4u72,P14902,A,UNION_P14902,binding site for residue HEM A 501,20,0.0,HEM,10.0,{'A'},21.0,True,PDBe,,,0,1,PDBe:AC1
+P15170,5lzt,JJ,1.0,3.65,5lzt,P15170,jj,UNION_P15170,binding site for residue GCP jj 700,24,0.0,GCP,10.0,{'JJ'},22.0,True,PDBe,,,0,1,PDBe:BI4
+P15559,5fuq,A,1.0,2.04,5fuq,P15559,A,UNION_P15559,BINDING SITE FOR RESIDUE FAD B 1274,5,10.0,FAD,50.0,"{'A', 'B'}",76.5,True,PDBe,,,0,1,PDBe:AC1
+P21802,6v6q,A,0.511,2.46,6v6q,P21802,A,UNION_P21802,binding site for residue ACP A 901,15,0.0,ACP,10.0,{'A'},18.0,True,PDBe,,,0,1,PDBe:AC1
+P24941,6q4g,A,1.0,0.98,6q4g,P24941,A,UNION_P24941,binding site for residue HJK A 301,17,0.0,HJK,10.0,{'A'},18.5,True,PDBe,,,0,1,PDBe:AC1
+P25440,4uyg,A,0.17,2.5,4uyg,P25440,A,UNION_P25440,BINDING SITE FOR RESIDUE 73B A 1456,8,0.0,73B,10.0,{'A'},14.0,True,PDBe,,,0,1,PDBe:AC1
+P26447,4cfr,A,1.0,1.4,4cfr,P26447,A,UNION_P26447,BINDING SITE FOR RESIDUE CA A 1096,6,0.0,CA,-100.0,{'A'},-97.0,True,PDBe,,,0,1,PDBe:AC1
+P27361,4qtb,A,1.0,1.4,4qtb,P27361,A,UNION_P27361,BINDING SITE FOR RESIDUE 38Z A 418,21,0.0,38Z,10.0,{'A'},20.5,True,PDBe,,,0,1,PDBe:BC9
+P29597,4oli,A,0.524,2.8,4oli,P29597,A,UNION_P29597,BINDING SITE FOR RESIDUE 2TT A 1202,12,0.0,2TT,10.0,{'A'},16.0,True,PDBe,,,0,1,PDBe:AC2
+P30530,5u6b,A,0.351,2.84,5u6b,P30530,A,UNION_P30530,BINDING SITE FOR RESIDUE 7YS,14,0.0,,0.0,{'A'},7.0,True,PDBe,,,0,1,PDBe:AC1
+P33981,6gvj,A,0.477,2.41,6gvj,P33981,A,UNION_P33981,binding site for residue GOL A 904,7,0.0,GOL,10.0,{'A'},13.5,True,PDBe,,,0,1,PDBe:AC4
+P36507,1s9i,A,0.865,3.2,1s9i,P36507,A,UNION_P36507,BINDING SITE FOR RESIDUE ATP A 535,17,10.0,ATP,50.0,{'A'},69.0,True,PDBe,,,0,1,PDBe:AC3
+P41182,6xmx,A,0.504,3.7,6xmx,P41182,A,UNION_P41182,binding site for residue U52 A 401,9,0.0,U52,10.0,"{'A', 'B', 'E'}",16.5,True,PDBe,,,0,1,PDBe:AC1
+P42226,4y5u,A,0.645,2.708,4y5u,P42226,A,UNION_P42226,binding site for residue NI A 701,4,0.0,NI,-100.0,"{'A', 'B'}",-97.5,True,PDBe,,,0,1,PDBe:AC1
+P42336,4jps,A,1.0,2.2,4jps,P42336,A,UNION_P42336,BINDING SITE FOR RESIDUE 1LT A 1102,14,0.0,1LT,10.0,{'A'},17.0,True,PDBe,,,0,1,PDBe:AC2
+P49841,1j1b,A,1.0,1.8,1j1b,P49841,A,UNION_P49841,BINDING SITE FOR RESIDUE ANP A 430,22,0.0,ANP,10.0,{'A'},21.0,True,PDBe,,,0,1,PDBe:AC1
+P51617,6bfn,A,0.473,2.26,6bfn,P51617,A,UNION_P51617,binding site for residue DL1 B 601,1,0.0,DL1,10.0,"{'A', 'B'}",15.5,True,PDBe,,,0,1,PDBe:AC2
+P52333,3lxl,A,0.284,1.74,3lxl,P52333,A,UNION_P52333,BINDING SITE FOR RESIDUE IZA A 1,13,0.0,IZA,10.0,{'A'},16.5,True,PDBe,,,0,1,PDBe:AC1
+P52789,5hex,A,0.983,2.734,5hex,P52789,A,UNION_P52789,BINDING SITE FOR RESIDUE 604,15,0.0,,0.0,{'A'},7.5,True,PDBe,,,0,1,PDBe:AC1
+P53350,2owb,A,0.552,2.1,2owb,P53350,A,UNION_P53350,BINDING SITE FOR RESIDUE 626 A 500,17,0.0,626,10.0,{'A'},18.5,True,PDBe,,,0,1,PDBe:AC4
+P56524,2vqm,A,0.378,1.8,2vqm,P56524,A,UNION_P56524,BINDING SITE FOR RESIDUE HA3,16,0.0,,0.0,{'A'},8.0,True,PDBe,,,0,1,PDBe:AC3
+P61964,7bed,A,1.0,1.26,7bed,P61964,A,UNION_P61964,binding site for residue SO4 A 401,6,0.0,SO4,10.0,{'A'},13.0,True,PDBe,,,0,1,PDBe:AC1
+Q00534,1blx,A,1.0,1.9,1blx,Q00534,A,UNION_Q00534,CALCIUM BINDING SITE,2,0.0,,0.0,{'A'},1.0,True,PDBe,,,0,1,PDBe:CAB
+Q06124,4gwf,A,0.909,2.1,4gwf,Q06124,A,UNION_Q06124,BINDING SITE FOR RESIDUE PGE A 609,10,0.0,PGE,10.0,{'A'},15.0,True,PDBe,,,0,1,PDBe:AC8
+Q06187,6vxq,A,0.439,1.4,6vxq,Q06187,A,UNION_Q06187,binding site for residue RQS A 702,13,0.0,RQS,10.0,{'A'},16.5,True,PDBe,,,0,1,PDBe:AC2
+Q06418,1rhf,A,0.214,1.96,1rhf,Q06418,A,UNION_Q06418,BINDING SITE FOR RESIDUE ACT A 305,3,0.0,ACT,10.0,"{'A', 'B'}",14.0,True,PDBe,,,0,1,PDBe:AC5
+Q12830,2ri7,A,0.055,1.45,2ri7,Q12830,A,UNION_Q12830,BINDING SITE FOR RESIDUE GOL A 503,5,0.0,GOL,10.0,{'A'},12.5,True,PDBe,,,0,1,PDBe:AC3
+Q12866,7aaz,A,0.301,1.855,7aaz,Q12866,A,UNION_Q12866,binding site for residue R6K A 901,20,0.0,R6K,10.0,{'A'},20.0,True,PDBe,,,0,1,PDBe:AC1
+Q13155,5a1n,B,0.722,2.1,5a1n,Q13155,B,UNION_Q13155,BINDING SITE FOR RESIDUE GOL B 1322,3,0.0,GOL,10.0,{'B'},11.5,True,PDBe,,,0,1,PDBe:AC2
+Q13164,4ic7,A,0.528,2.6,4ic7,Q13164,A,UNION_Q13164,BINDING SITE FOR RESIDUE ANP A 501,13,0.0,ANP,10.0,{'A'},16.5,True,PDBe,,,0,1,PDBe:AC1
+Q13489,2uvl,A,0.159,1.91,2uvl,Q13489,A,UNION_Q13489,BINDING SITE FOR RESIDUE ZN A 1336,4,0.0,ZN,-100.0,{'A'},-98.0,True,PDBe,,,0,1,PDBe:AC1
+Q13490,3t6p,A,0.557,1.897,3t6p,Q13490,A,UNION_Q13490,BINDING SITE FOR RESIDUE ZN A 1001,4,0.0,ZN,-100.0,{'A'},-98.0,True,PDBe,,,0,1,PDBe:AC1
+Q13547,4bkx,B,1.0,3.0,4bkx,Q13547,B,UNION_Q13547,BINDING SITE FOR RESIDUE ACT B 601,8,0.0,ACT,10.0,{'B'},14.0,True,PDBe,,,0,1,PDBe:AC2
+Q13882,6cz4,A,0.581,1.5,6cz4,Q13882,A,UNION_Q13882,binding site for residue FKY A 9001,20,0.0,FKY,10.0,{'A'},20.0,True,PDBe,,,0,1,PDBe:AC1
+Q14004,5efq,A,0.229,2.0,5efq,Q14004,A,UNION_Q14004,binding site for residue ADP A 1101,20,10.0,ADP,50.0,{'A'},71.5,True,PDBe,,,0,1,PDBe:AC1
+Q15418,3rny,A,0.444,2.7,3rny,Q15418,A,UNION_Q15418,BINDING SITE FOR RESIDUE NA A 1,5,0.0,,-100.0,{'A'},-97.5,True,PDBe,,,0,1,PDBe:AC1
+Q15759,3gc9,A,1.0,2.05,3gc9,Q15759,A,UNION_Q15759,BINDING SITE FOR RESIDUE B45 A 365,17,0.0,B45,10.0,{'A'},18.5,True,PDBe,,,0,1,PDBe:AC2
+Q15910,5hyn,A,1.0,2.95,5hyn,Q15910,A,UNION_Q15910,binding site for residue SAH A 1009,15,0.0,SAH,50.0,{'A'},57.5,True,PDBe,,,0,1,PDBe:AC9
+Q16288,6kzd,A,0.386,1.708,6kzd,Q16288,A,UNION_Q16288,binding site for residue DZ6 A 901,18,0.0,DZ6,10.0,{'A'},19.0,True,PDBe,,,0,1,PDBe:AC1
+Q16678,3pm0,A,0.908,2.7,3pm0,Q16678,A,UNION_Q16678,BINDING SITE FOR RESIDUE HEM A 900,25,0.0,HEM,10.0,{'A'},22.5,True,PDBe,,,0,1,PDBe:AC1
+Q460N5,4d86,A,0.229,2.0,4d86,Q460N5,A,UNION_Q460N5,BINDING SITE FOR RESIDUE ADP A 1202,19,10.0,ADP,50.0,{'A'},69.5,True,PDBe,,,0,1,PDBe:AC2
+Q86X55,2y1w,A,0.572,2.1,2y1w,Q86X55,A,UNION_Q86X55,BINDING SITE FOR RESIDUE SFG A 1001,25,0.0,SFG,10.0,{'A'},22.5,True,PDBe,,,0,1,PDBe:AC1
+Q8IXJ6,5fyq,A,0.915,3.0,5fyq,Q8IXJ6,A,UNION_Q8IXJ6,BINDING SITE FOR RESIDUE SO4 A 1357,5,0.0,SO4,10.0,{'A'},12.5,True,PDBe,,,0,1,PDBe:AC2
+Q92830,1z4r,A,0.198,1.74,1z4r,Q92830,A,UNION_Q92830,BINDING SITE FOR RESIDUE ACO A 401,32,0.0,ACO,10.0,{'A'},27.0,True,PDBe,,,0,1,PDBe:AC1
+Q92831,1cm0,A,0.202,2.3,1cm0,Q92831,A,UNION_Q92831,BINDING SITE FOR RESIDUE COA A 701,21,10.0,COA,50.0,{'A'},70.5,True,PDBe,,,0,1,PDBe:AC2
+Q92918,7kac,A,0.383,1.85,7kac,Q92918,A,UNION_Q92918,binding site for residue W9D A 401,14,0.0,W9D,10.0,{'A'},17.0,True,PDBe,,,0,1,PDBe:AC1
+Q96BR1,6edx,A,0.234,2.009,6edx,Q96BR1,A,UNION_Q96BR1,binding site for residue GOL A 201,7,0.0,GOL,10.0,{'A'},13.5,True,PDBe,,,0,1,PDBe:AC1
+Q96C86,1st0,A,1.0,1.9,1st0,Q96C86,A,UNION_Q96C86,BINDING SITE FOR RESIDUE GTG A 651,31,0.0,GTG,10.0,"{'A', 'B'}",27.0,True,PDBe,,,0,1,PDBe:AC4
+Q96RR4,6cmj,A,0.514,2.4,6cmj,Q96RR4,A,UNION_Q96RR4,BINDING SITE FOR RESIDUE F6J,15,0.0,,0.0,{'A'},7.5,True,PDBe,,,0,1,PDBe:AC1
+Q9BV86,5cvd,A,1.0,1.3,5cvd,Q9BV86,A,UNION_Q9BV86,binding site for residue SAH A 301,21,0.0,SAH,50.0,"{'D', 'A'}",61.0,True,PDBe,,,0,1,PDBe:AC1
+Q9BY41,5dc8,A,1.0,1.3,5dc8,Q9BY41,A,UNION_Q9BY41,binding site for residue GOL B 404,1,0.0,GOL,10.0,"{'A', 'B'}",13.0,True,PDBe,,,0,1,PDBe:AC7
+Q9H8M2,5twx,A,0.196,2.55,5twx,Q9H8M2,A,UNION_Q9H8M2,binding site for residues 7P7 A 4000 and 7P7 C 4000,16,0.0,,0.0,"{'C', 'A', 'B'}",14.5,True,PDBe,,,0,1,PDBe:AC4
+Q9NYV4,4nst,A,0.235,2.2,4nst,Q9NYV4,A,UNION_Q9NYV4,BINDING SITE FOR RESIDUE ADP A 1101,21,10.0,ADP,50.0,{'A'},71.5,True,PDBe,,,0,1,PDBe:AC1
+Q9NZQ7,4z18,A,0.813,1.952,4z18,Q9NZQ7,A,UNION_Q9NZQ7,binding site for residue CL A 301,4,0.0,CL,-100.0,{'A'},-98.0,True,PDBe,,,0,1,PDBe:AC1
+Q9Y243,2x18,A,0.246,1.46,2x18,Q9Y243,A,UNION_Q9Y243,BINDING SITE FOR RESIDUE EPE A 500,6,0.0,EPE,10.0,{'A'},13.0,True,PDBe,,,0,1,PDBe:AC1
+Q9Y616,6ziw,I,0.529,2.18,6ziw,Q9Y616,I,UNION_Q9Y616,binding site for residue AGS I 501,14,0.0,AGS,10.0,{'I'},17.0,True,PDBe,,,0,1,PDBe:AC1
+O15264,8x23,A,0.964,1.5,8x23,,,UNION_O15264,P2Rank predicted pocket rank=1 (score=18.74) (prob=0.829),23,,,,{'A'},113.14,,P2Rank,18.74,0.829,1,1,P2Rank:PR1
+O43353,8aza,A,0.587,3.15,8aza,,,UNION_O43353,P2Rank predicted pocket rank=1 (score=28.79) (prob=0.927),24,,,,"{'A', 'B'}",145.49,,P2Rank,28.79,0.927,1,1,P2Rank:PR1
+O60674,4z32,A,0.429,3.04,4z32,,,UNION_O60674,P2Rank predicted pocket rank=10 (score=22.27) (prob=0.879),30,,,,{'A'},125.17,,P2Rank,22.27,0.879,1,1,P2Rank:PR10
+O60760,7jr8,A,1.0,1.13,7jr8,,,UNION_O60760,P2Rank predicted pocket rank=1 (score=43.96) (prob=0.971),13,,,,"{'A', 'B'}",159.56,,P2Rank,43.96,0.971,1,1,P2Rank:PR1
+O75530,8vmi,A,1.0,3.1,8vmi,,,UNION_O75530,P2Rank predicted pocket rank=2 (score=30.94) (prob=0.937),26,,,,"{'C', 'A'}",139.64,,P2Rank,30.94,0.937,1,1,P2Rank:PR2
+O75533,7q4o,A,1.0,2.1,7q4o,,,UNION_O75533,P2Rank predicted pocket rank=2 (score=17.17) (prob=0.797),15,,,,"{'A', 'G'}",107.37,,P2Rank,17.17,0.797,1,1,P2Rank:PR2
+O96013,5upl,A,0.719,3.003,5upl,,,UNION_O96013,P2Rank predicted pocket rank=1 (score=10.12) (prob=0.544),23,,,,{'A'},76.02000000000001,,P2Rank,10.12,0.544,1,1,P2Rank:PR1
+O96028,7cro,I,0.516,3.75,7cro,,,UNION_O96028,P2Rank predicted pocket rank=1 (score=13.43) (prob=0.686),19,,,,"{'I', 'M'}",94.03,,P2Rank,13.43,0.686,1,1,P2Rank:PR1
+P00533,7syd,A,1.0,3.1,7syd,,,UNION_P00533,P2Rank predicted pocket rank=2 (score=13.3) (prob=0.681),23,,,,"{'C', 'A'}",96.4,,P2Rank,13.3,0.681,1,1,P2Rank:PR2
+P01116,7vvb,A,1.0,1.7,7vvb,,,UNION_P01116,P2Rank predicted pocket rank=1 (score=13.03) (prob=0.672),22,,,,{'A'},91.23,,P2Rank,13.03,0.672,1,1,P2Rank:PR1
+P03436,6bkm,B,0.316,2.2,6bkm,,,UNION_P03436,P2Rank predicted pocket rank=1 (score=10.92) (prob=0.586),5,,,,"{'B', 'E', 'F', 'C', 'A', 'D'}",78.52,,P2Rank,10.92,0.586,1,1,P2Rank:PR1
+P04629,7n3t,A,0.454,1.84,7n3t,,,UNION_P04629,P2Rank predicted pocket rank=1 (score=24.58) (prob=0.9),5,,,,"{'C', 'A', 'B'}",126.58,,P2Rank,24.58,0.9,1,1,P2Rank:PR1
+P07195,8s88,A,1.0,2.07,8s88,,,UNION_P07195,P2Rank predicted pocket rank=1 (score=39.35) (prob=0.962),18,,,,"{'H', 'A', 'G', 'B'}",155.55,,P2Rank,39.35,0.962,1,1,P2Rank:PR1
+P07437,7ttt,A,1.0,2.9,7ttt,,,UNION_P07437,P2Rank predicted pocket rank=10 (score=19.36) (prob=0.838),27,,,,{'A'},116.66,,P2Rank,19.36,0.838,1,1,P2Rank:PR10
+P07900,7krj,A,1.0,2.56,7krj,,,UNION_P07900,P2Rank predicted pocket rank=2 (score=25.16) (prob=0.904),34,,,,{'A'},132.56,,P2Rank,25.16,0.904,1,1,P2Rank:PR2
+P08581,7mo9,E,1.0,4.0,7mo9,,,UNION_P08581,P2Rank predicted pocket rank=2 (score=7.2) (prob=0.375),17,,,,{'E'},53.2,,P2Rank,7.2,0.375,1,1,P2Rank:PR2
+P0DTD1,8yb5,A,0.274,4.2,8yb5,,,UNION_P0DTD1,P2Rank predicted pocket rank=1 (score=8.46) (prob=0.451),4,,,,"{'C', 'A'}",62.56,,P2Rank,8.46,0.451,1,1,P2Rank:PR1
+P10415,5jsn,A,0.866,2.1,5jsn,,,UNION_P10415,P2Rank predicted pocket rank=3 (score=2.36) (prob=0.062),10,,,,{'A'},13.56,,P2Rank,2.36,0.062,1,1,P2Rank:PR3
+P10636,9pgo,A,1.0,2.29,9pgo,,,UNION_P10636,P2Rank predicted pocket rank=1 (score=24.03) (prob=0.895),3,,,,"{'B', 'E', 'F', 'C', 'A', 'D'}",125.03,,P2Rank,24.03,0.895,1,1,P2Rank:PR1
+P11362,8jqi,B,1.0,4.1,8jqi,,,UNION_P11362,P2Rank predicted pocket rank=4 (score=9.36) (prob=0.503),19,,,,{'B'},69.16,,P2Rank,9.36,0.503,1,1,P2Rank:PR4
+P11474,3d24,A,0.548,2.11,3d24,,,UNION_P11474,P2Rank predicted pocket rank=1 (score=5.03) (prob=0.229),18,,,,{'A'},36.93000000000001,,P2Rank,5.03,0.229,1,1,P2Rank:PR1
+P11802,3g33,A,1.0,3.0,3g33,,,UNION_P11802,P2Rank predicted pocket rank=2 (score=6.41) (prob=0.323),16,,,,{'A'},46.71000000000001,,P2Rank,6.41,0.323,1,1,P2Rank:PR2
+P14174,9jit,A,1.0,1.08,9jit,,,UNION_P14174,P2Rank predicted pocket rank=1 (score=72.87) (prob=0.992),16,,,,"{'C', 'A', 'B'}",195.07,,P2Rank,72.87,0.992,1,1,P2Rank:PR1
+P14625,9n9j,y3,1.0,3.2,9n9j,,,UNION_P14625,P2Rank predicted pocket rank=1 (score=37.19) (prob=0.957),2,,,,"{'y3', 'I'}",151.89,,P2Rank,37.19,0.957,1,1,P2Rank:PR1
+P14679,7rk7,C,0.018,2.54,7rk7,,,UNION_P14679,P2Rank predicted pocket rank=2 (score=4.93) (prob=0.222),4,,,,"{'C', 'A', 'D'}",35.129999999999995,,P2Rank,4.93,0.222,1,1,P2Rank:PR2
+P15056,8vys,A,1.0,3.06,8vys,,,UNION_P15056,P2Rank predicted pocket rank=1 (score=25.4) (prob=0.906),25,,,,{'A'},128.5,,P2Rank,25.4,0.906,1,1,P2Rank:PR1
+P16591,2kk6,A,0.128,,2kk6,,,UNION_P16591,P2Rank predicted pocket rank=1 (score=1.39) (prob=0.017),7,,,,{'A'},6.59,,P2Rank,1.39,0.017,1,1,P2Rank:PR1
+P17706,7f5n,A,0.757,1.93,7f5n,,,UNION_P17706,P2Rank predicted pocket rank=1 (score=16.98) (prob=0.792),11,,,,"{'C', 'A'}",109.68,,P2Rank,16.98,0.792,1,1,P2Rank:PR1
+P18031,1a5y,A,0.759,2.5,1a5y,,,UNION_P18031,P2Rank predicted pocket rank=1 (score=5.31) (prob=0.25),10,,,,{'A'},35.31,,P2Rank,5.31,0.25,1,1,P2Rank:PR1
+P22736,2qw4,A,0.421,2.8,2qw4,,,UNION_P22736,P2Rank predicted pocket rank=3 (score=4.12) (prob=0.166),10,,,,{'A'},25.72,,P2Rank,4.12,0.166,1,1,P2Rank:PR3
+P23458,5l04,A,0.474,2.1,5l04,,,UNION_P23458,P2Rank predicted pocket rank=1 (score=29.57) (prob=0.932),39,,,,{'A'},142.27,,P2Rank,29.57,0.932,1,1,P2Rank:PR1
+P30291,8bju,A,0.441,1.53,8bju,,,UNION_P30291,P2Rank predicted pocket rank=1 (score=36.47) (prob=0.956),38,,,,{'A'},151.07,,P2Rank,36.47,0.956,1,1,P2Rank:PR1
+P31749,7nh5,A,0.927,1.9,7nh5,,,UNION_P31749,P2Rank predicted pocket rank=1 (score=25.86) (prob=0.909),45,,,,{'A'},139.26,,P2Rank,25.86,0.909,1,1,P2Rank:PR1
+P31751,8q61,A,1.0,2.32,8q61,,,UNION_P31751,P2Rank predicted pocket rank=1 (score=13.52) (prob=0.689),20,,,,{'A'},92.42,,P2Rank,13.52,0.689,1,1,P2Rank:PR1
+P35348,7ym8,A,0.723,2.92,7ym8,,,UNION_P35348,P2Rank predicted pocket rank=1 (score=31.84) (prob=0.941),25,,,,{'A'},138.44,,P2Rank,31.84,0.941,1,1,P2Rank:PR1
+P35968,3v2a,R,0.557,3.204,3v2a,,,UNION_P35968,P2Rank predicted pocket rank=1 (score=4.19) (prob=0.171),6,,,,"{'R', 'A'}",27.790000000000003,,P2Rank,4.19,0.171,1,1,P2Rank:PR1
+P36888,7qdp,E,0.533,3.691,7qdp,,,UNION_P36888,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),1,,,,"{'E', 'A'}",81.67,,P2Rank,11.67,0.62,1,1,P2Rank:PR2
+P36969,9j6l,A,0.873,,9j6l,,,UNION_P36969,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.133),10,,,,{'A'},21.87,,P2Rank,3.57,0.133,1,1,P2Rank:PR1
+P37268,3vj8,A,0.815,1.52,3vj8,,,UNION_P37268,P2Rank predicted pocket rank=1 (score=34.46) (prob=0.95),36,,,,{'A'},147.46,,P2Rank,34.46,0.95,1,1,P2Rank:PR1
+P37840,9euu,A,1.0,1.93,9euu,,,UNION_P37840,P2Rank predicted pocket rank=1 (score=69.89) (prob=0.991),7,,,,"{'J', 'L', 'I', 'E', 'K', 'C', 'A', 'G', 'M'}",198.99,,P2Rank,69.89,0.991,1,1,P2Rank:PR1
+P40337,8qvu,B,1.0,2.24,8qvu,,,UNION_P40337,P2Rank predicted pocket rank=1 (score=18.82) (prob=0.831),18,,,,"{'A', 'B'}",115.42,,P2Rank,18.82,0.831,1,1,P2Rank:PR1
+P40763,6tlc,A,0.774,2.9,6tlc,,,UNION_P40763,P2Rank predicted pocket rank=1 (score=3.3) (prob=0.116),12,,,,{'A'},20.9,,P2Rank,3.3,0.116,1,1,P2Rank:PR1
+P42229,7ubt,A,0.718,2.352,7ubt,,,UNION_P42229,P2Rank predicted pocket rank=1 (score=6.41) (prob=0.323),17,,,,{'A'},47.21000000000001,,P2Rank,6.41,0.323,1,1,P2Rank:PR1
+P42345,8era,A,1.0,2.86,8era,,,UNION_P42345,P2Rank predicted pocket rank=1 (score=16.04) (prob=0.769),9,,,,"{'A', 'B'}",103.44,,P2Rank,16.04,0.769,1,1,P2Rank:PR1
+P43490,8dsc,A,1.0,1.321,8dsc,,,UNION_P43490,P2Rank predicted pocket rank=1 (score=85.17) (prob=0.995),39,,,,"{'A', 'B'}",213.67,,P2Rank,85.17,0.995,1,1,P2Rank:PR1
+P49336,8tq2,A,1.0,3.8,8tq2,,,UNION_P49336,P2Rank predicted pocket rank=1 (score=13.75) (prob=0.698),22,,,,{'A'},94.55,,P2Rank,13.75,0.698,1,1,P2Rank:PR1
+P49840,7sxf,A,0.712,1.94,7sxf,,,UNION_P49840,P2Rank predicted pocket rank=1 (score=11.56) (prob=0.616),16,,,,{'A'},81.16,,P2Rank,11.56,0.616,1,1,P2Rank:PR1
+P50750,4ec9,A,0.997,3.21,4ec9,,,UNION_P50750,P2Rank predicted pocket rank=1 (score=9.52) (prob=0.512),18,,,,{'A'},69.72,,P2Rank,9.52,0.512,1,1,P2Rank:PR1
+P51531,9ayq,A,0.405,2.9,9ayq,,,UNION_P51531,P2Rank predicted pocket rank=2 (score=20.36) (prob=0.854),29,,,,{'A'},120.26,,P2Rank,20.36,0.854,1,1,P2Rank:PR2
+P51692,6mbz,A,0.722,3.21,6mbz,,,UNION_P51692,P2Rank predicted pocket rank=2 (score=3.97) (prob=0.157),13,,,,{'A'},26.17,,P2Rank,3.97,0.157,1,1,P2Rank:PR2
+P62937,9e3s,C,1.0,1.08,9e3s,,,UNION_P62937,P2Rank predicted pocket rank=1 (score=29.92) (prob=0.933),25,,,,"{'C', 'B'}",139.72000000000003,,P2Rank,29.92,0.933,1,1,P2Rank:PR1
+P62942,8x6p,A,1.0,1.05,8x6p,,,UNION_P62942,P2Rank predicted pocket rank=1 (score=7.12) (prob=0.37),15,,,,{'A'},51.62,,P2Rank,7.12,0.37,1,1,P2Rank:PR1
+P98170,1i4o,C,0.284,2.4,1i4o,,,UNION_P98170,P2Rank predicted pocket rank=2 (score=3.21) (prob=0.11),2,,,,"{'C', 'A'}",19.21,,P2Rank,3.21,0.11,1,1,P2Rank:PR2
+Q00987,8bgu,F,1.0,4.1,8bgu,,,UNION_Q00987,P2Rank predicted pocket rank=6 (score=1.21) (prob=0.011),3,,,,"{'B', 'F'}",8.809999999999999,,P2Rank,1.21,0.011,1,1,P2Rank:PR6
+Q02750,9ay7,B,1.0,2.41,9ay7,,,UNION_Q02750,P2Rank predicted pocket rank=1 (score=25.74) (prob=0.908),9,,,,"{'A', 'B'}",133.04,,P2Rank,25.74,0.908,1,1,P2Rank:PR1
+Q03111,8pji,A,0.265,1.7,8pji,,,UNION_Q03111,P2Rank predicted pocket rank=1 (score=2.13) (prob=0.049),8,,,,{'A'},11.03,,P2Rank,2.13,0.049,1,1,P2Rank:PR1
+Q05397,4ny0,A,0.356,2.8,4ny0,,,UNION_Q05397,P2Rank predicted pocket rank=1 (score=7.47) (prob=0.392),8,,,,"{'A', 'D'}",55.67,,P2Rank,7.47,0.392,1,1,P2Rank:PR1
+Q07817,8fy0,D,0.91,2.94,8fy0,,,UNION_Q07817,P2Rank predicted pocket rank=1 (score=10.45) (prob=0.562),12,,,,{'D'},72.65,,P2Rank,10.45,0.562,1,1,P2Rank:PR1
+Q07820,5jsb,A,0.511,2.74,5jsb,,,UNION_Q07820,P2Rank predicted pocket rank=2 (score=11.65) (prob=0.62),13,,,,"{'H', 'A', 'G'}",84.15,,P2Rank,11.65,0.62,1,1,P2Rank:PR2
+Q07889,3ksy,A,0.787,3.178,3ksy,,,UNION_Q07889,P2Rank predicted pocket rank=1 (score=16.27) (prob=0.775),22,,,,{'A'},104.77,,P2Rank,16.27,0.775,1,1,P2Rank:PR1
+Q08881,9nwx,A,0.431,1.348,9nwx,,,UNION_Q08881,P2Rank predicted pocket rank=1 (score=35.25) (prob=0.952),33,,,,{'A'},146.95,,P2Rank,35.25,0.952,1,1,P2Rank:PR1
+Q09472,8hag,K,0.327,3.2,8hag,,,UNION_Q09472,P2Rank predicted pocket rank=1 (score=18.48) (prob=0.823),26,,,,{'K'},113.78,,P2Rank,18.48,0.823,1,1,P2Rank:PR1
+Q12834,9i69,A,1.0,1.463,9i69,,,UNION_Q12834,P2Rank predicted pocket rank=1 (score=16.39) (prob=0.778),36,,,,{'A'},112.19,,P2Rank,16.39,0.778,1,1,P2Rank:PR1
+Q13153,3q52,A,0.547,1.801,3q52,,,UNION_Q13153,P2Rank predicted pocket rank=1 (score=10.33) (prob=0.555),19,,,,{'A'},75.33000000000001,,P2Rank,10.33,0.555,1,1,P2Rank:PR1
+Q13177,9m41,A,1.0,3.02,9m41,,,UNION_Q13177,P2Rank predicted pocket rank=2 (score=5.76) (prob=0.28),9,,,,{'A'},38.260000000000005,,P2Rank,5.76,0.28,1,1,P2Rank:PR2
+Q14145,6wcq,C,1.0,8.5,6wcq,,,UNION_Q14145,P2Rank predicted pocket rank=1 (score=39.23) (prob=0.961),10,,,,"{'C', 'B'}",154.82999999999998,,P2Rank,39.23,0.961,1,1,P2Rank:PR1
+Q14289,4eku,A,0.386,3.25,4eku,,,UNION_Q14289,P2Rank predicted pocket rank=1 (score=10.38) (prob=0.557),14,,,,{'A'},73.08,,P2Rank,10.38,0.557,1,1,P2Rank:PR1
+Q15022,8vmi,L,1.0,3.1,8vmi,,,UNION_Q15022,P2Rank predicted pocket rank=5 (score=11.72) (prob=0.622),3,,,,"{'L', 'T', 'N'}",84.92,,P2Rank,11.72,0.622,1,1,P2Rank:PR5
+Q15059,2yw5,A,0.18,,2yw5,,,UNION_Q15059,P2Rank predicted pocket rank=1 (score=11.17) (prob=0.599),14,,,,{'A'},78.07,,P2Rank,11.17,0.599,1,1,P2Rank:PR1
+Q16539,3oef,X,1.0,1.6,3oef,,,UNION_Q16539,P2Rank predicted pocket rank=1 (score=16.58) (prob=0.781),23,,,,{'X'},106.18,,P2Rank,16.58,0.781,1,1,P2Rank:PR1
+Q5S007,8tze,A,1.0,2.9,8tze,,,UNION_Q5S007,P2Rank predicted pocket rank=1 (score=14.11) (prob=0.712),20,,,,{'A'},95.31,,P2Rank,14.11,0.712,1,1,P2Rank:PR1
+Q86U86,7y8r,U,0.937,4.4,7y8r,,,UNION_Q86U86,P2Rank predicted pocket rank=26 (score=6.66) (prob=0.338),1,,,,"{'O', 'U', 'L', 'V', 'N'}",45.46000000000001,,P2Rank,6.66,0.338,1,1,P2Rank:PR26
+Q86WV6,8ywb,A,1.0,2.49,8ywb,,,UNION_Q86WV6,P2Rank predicted pocket rank=1 (score=2.51) (prob=0.07),5,,,,"{'A', 'B', 'D'}",14.510000000000002,,P2Rank,2.51,0.07,1,1,P2Rank:PR1
+Q8N4E7,7o63,A,0.752,1.16,7o63,,,UNION_Q8N4E7,P2Rank predicted pocket rank=1 (score=3.57) (prob=0.132),9,,,,{'A'},21.27,,P2Rank,3.57,0.132,1,1,P2Rank:PR1
+Q8NB16,6lk5,A,1.0,2.5,6lk5,,,UNION_Q8NB16,P2Rank predicted pocket rank=1 (score=8.41) (prob=0.449),19,,,,{'A'},62.81,,P2Rank,8.41,0.449,1,1,P2Rank:PR1
+Q8TBX8,2gk9,A,0.926,2.8,2gk9,,,UNION_Q8TBX8,P2Rank predicted pocket rank=3 (score=9.98) (prob=0.537),23,,,,{'A'},75.18,,P2Rank,9.98,0.537,1,1,P2Rank:PR3
+Q92769,7zzp,A,1.0,1.52,7zzp,,,UNION_Q92769,P2Rank predicted pocket rank=1 (score=18.45) (prob=0.823),12,,,,"{'A', 'B'}",114.25,,P2Rank,18.45,0.823,1,1,P2Rank:PR1
+Q92793,8han,K,0.324,4.2,8han,,,UNION_Q92793,P2Rank predicted pocket rank=1 (score=16.42) (prob=0.778),25,,,,{'K'},106.72,,P2Rank,16.42,0.778,1,1,P2Rank:PR1
+Q93009,9k2w,A,1.0,3.54,9k2w,,,UNION_Q93009,P2Rank predicted pocket rank=2 (score=11.67) (prob=0.62),8,,,,"{'A', 'B'}",87.17,,P2Rank,11.67,0.62,1,1,P2Rank:PR2
+Q96SW2,8tnq,B,1.0,2.41,8tnq,,,UNION_Q96SW2,P2Rank predicted pocket rank=2 (score=17.67) (prob=0.806),4,,,,"{'A', 'B'}",114.77,,P2Rank,17.67,0.806,1,1,P2Rank:PR2
+Q9BXF3,8ru1,A,0.077,1.66,8ru1,,,UNION_Q9BXF3,P2Rank predicted pocket rank=1 (score=18.21) (prob=0.817),3,,,,"{'C', 'A', 'D'}",114.41,,P2Rank,18.21,0.817,1,1,P2Rank:PR1
+Q9BZ95,7crq,I,0.527,3.15,7crq,,,UNION_Q9BZ95,P2Rank predicted pocket rank=3 (score=7.3) (prob=0.381),17,,,,"{'I', 'M'}",55.9,,P2Rank,7.3,0.381,1,1,P2Rank:PR3
+Q9NPI1,7vdv,T,1.0,3.4,7vdv,,,UNION_Q9NPI1,P2Rank predicted pocket rank=2 (score=18.57) (prob=0.825),10,,,,"{'Y', 'T', 'Q', 'A', 'Z'}",118.07,,P2Rank,18.57,0.825,1,1,P2Rank:PR2
+Q9NTG7,8bbk,A,1.0,3.27,8bbk,,,UNION_Q9NTG7,P2Rank predicted pocket rank=6 (score=9.54) (prob=0.513),16,,,,"{'A', 'G'}",69.84,,P2Rank,9.54,0.513,1,1,P2Rank:PR6
+Q9NWZ3,8dks,A,1.0,2.45,8dks,,,UNION_Q9NWZ3,P2Rank predicted pocket rank=1 (score=16.26) (prob=0.775),11,,,,"{'A', 'B'}",106.76,,P2Rank,16.26,0.775,1,1,P2Rank:PR1
+Q9NXF7,8g46,B,1.0,2.2,8g46,,,UNION_Q9NXF7,P2Rank predicted pocket rank=1 (score=19.62) (prob=0.842),7,,,,"{'C', 'B'}",116.82,,P2Rank,19.62,0.842,1,1,P2Rank:PR1
+Q9UBN7,5edu,A,0.294,2.79,5edu,,,UNION_Q9UBN7,P2Rank predicted pocket rank=2 (score=28.22) (prob=0.924),23,,,,{'A'},132.12,,P2Rank,28.22,0.924,1,1,P2Rank:PR2
+Q9UGN5,6x0l,P,0.978,3.9,6x0l,,,UNION_Q9UGN5,P2Rank predicted pocket rank=1 (score=41.31) (prob=0.966),45,,,,"{'O', 'P'}",166.91,,P2Rank,41.31,0.966,1,1,P2Rank:PR1
+Q9UK73,8wqf,F,1.0,3.27,8wqf,,,UNION_Q9UK73,P2Rank predicted pocket rank=7 (score=7.58) (prob=0.4),18,,,,"{'A', 'G', 'F'}",59.08,,P2Rank,7.58,0.4,1,1,P2Rank:PR7
+Q9UM73,7nx3,A,0.239,2.81,7nx3,,,UNION_Q9UM73,P2Rank predicted pocket rank=2 (score=7.18) (prob=0.373),7,,,,"{'C', 'A'}",50.98,,P2Rank,7.18,0.373,1,1,P2Rank:PR2
+Q9Y2I7,7k2v,A,0.208,6.6,7k2v,,,UNION_Q9Y2I7,P2Rank predicted pocket rank=1 (score=39.1) (prob=0.961),51,,,,{'A'},160.7,,P2Rank,39.1,0.961,1,1,P2Rank:PR1
+Q9Y4B6,7v7c,A,1.0,3.7,7v7c,,,UNION_Q9Y4B6,P2Rank predicted pocket rank=8 (score=14.96) (prob=0.74),22,,,,"{'C', 'A'}",102.46,,P2Rank,14.96,0.74,1,1,P2Rank:PR8

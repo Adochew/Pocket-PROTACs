@@ -17,7 +17,7 @@ Create and activate the environment:
 ```bash
 conda env create -f assets/environment.yml -n <ENV_NAME>
 conda activate <ENV_NAME>
-````
+```
 
 (Optional) If you modify dependencies, export your current environment:
 
@@ -42,7 +42,7 @@ conda env export > assets/environment.yml
 
 All data processing scripts are organized under `data/` and are intended to run **sequentially**.
 
-> Recommended: run scripts from the repository root, so relative paths remain consistent.
+> Run each stage from its own directory; the commands below start and finish at the repository root.
 
 ### 01_raw — Raw PROTAC table & UniProt list
 
@@ -60,7 +60,9 @@ Files / scripts:
 Run:
 
 ```bash
-python data/01_raw/find_uniprot.py
+cd data/01_raw
+python find_uniprot.py
+cd ../..
 ```
 
 ---
@@ -80,7 +82,9 @@ Files / scripts:
 Run:
 
 ```bash
-python data/02_uniprot/find_pdb.py
+cd data/02_uniprot
+python find_pdb.py
+cd ../..
 ```
 
 ---
@@ -101,7 +105,9 @@ Files / scripts:
 Run:
 
 ```bash
-python data/03_pockets_pdbe/find_pockets.py
+cd data/03_pockets_pdbe
+python find_pockets.py
+cd ../..
 ```
 
 ---
@@ -114,6 +120,8 @@ Pocket prediction is performed using P2Rank, a structure-based pocket detection 
 
 Tool repository:
 https://github.com/rdk/p2rank
+
+Set `P2RANK_BIN` to your installed P2Rank launcher, or put `prank` on PATH.
 
 Files / scripts:
 
@@ -128,15 +136,17 @@ Files / scripts:
 Run:
 
 ```bash
-python data/04_pockets_p2rank/run_p2rank.py
-python data/04_pockets_p2rank/parse_p2rank.py
+cd data/04_pockets_p2rank
+python run_p2rank.py
+python parse_p2rank.py
+cd ../..
 ```
 
 ---
 
 ### 05_select — Select / filter pockets for downstream usage
 
-**Goal:** choose the final pocket candidates used for training.
+**Goal:** retain the top 3 candidates per protein from each branch (`TOP_K` in each selection script).
 
 Files / scripts:
 
@@ -152,29 +162,32 @@ Files / scripts:
 Run:
 
 ```bash
-python data/05_select/select_pockets.py
-python data/05_select/select_p2rank_pockets.py
+cd data/05_select
+python select_pockets.py
+python select_p2rank_pockets.py
+cd ../..
 ```
 
 ---
 
 ### 06_merge — Merge PDBe & P2Rank pockets
 
-**Goal:** merge pocket sources into a unified final pocket annotation.
+**Goal:** union available PDBe and P2Rank candidate residues on the selected chain, deduplicate them, and write one combined pocket per protein.
 
 Files / scripts:
 
-* `data/06_merge/merge_pdbe_p2rank_pockets.py`
+* `data/06_merge/merge_pdbe_p2rank_pockets.py` (calls `src/pocket_union.py`)
 * outputs:
 
   * `final_pockets.csv`
   * `final_pocket_residues.csv`
-  * `uniprot_best_pdb.csv` (merged copy)
 
 Run:
 
 ```bash
-python data/06_merge/merge_pdbe_p2rank_pockets.py
+cd data/06_merge
+python merge_pdbe_p2rank_pockets.py
+cd ../..
 ```
 
 ---
@@ -195,7 +208,9 @@ Files / scripts:
 Run:
 
 ```bash
-python data/07_mask/build_uniprot_pocket_mask.py
+cd data/07_mask
+python build_uniprot_pocket_mask.py
+cd ../..
 ```
 
 ---
@@ -217,8 +232,10 @@ Files / scripts:
 Run:
 
 ```bash
-python data/08_supplementation/cache_structures.py
-python data/08_supplementation/augment_pocket_features.py
+cd data/08_supplementation
+python cache_structures.py
+python augment_pocket_features.py
+cd ../..
 ```
 
 ---
@@ -246,8 +263,10 @@ Files / scripts:
 Run:
 
 ```bash
-python data/09_esm/embed_from_csv_esms.py
-python data/09_esm/make_index.py
+cd data/09_esm
+python embed_from_csv_esms.py --modeldir /path/to/esm_models --ckpt /path/to/esm_650m_s.pth --save_pocket
+python make_index.py
+cd ../..
 ```
 
 ---
@@ -255,7 +274,7 @@ python data/09_esm/make_index.py
 ## Training & Evaluation
 
 Before training, the dataset must be **prepared and split** according to the configuration file.
-Training and evaluation are then performed using the main entrypoint.
+Training and evaluation are then performed using the main entrypoint. The model uses additive interaction fusion and `BCE + lambda_pocket * mean_valid(1 - pocket_coverage)`, excluding empty pocket masks. The default weight is `0.01`, ramped up over 3 epochs; the former evidence heads and gate are disabled.
 
 ---
 
@@ -269,14 +288,16 @@ This step performs:
 
 * dataset loading
 * molecule-disjoint (and optional cold-start) splitting
-* construction of training / validation / test sets
+* construction of training / test sets; if no validation split is present, the loader holds out 12.5% of training SMILES groups for validation and records `splits_used.json`
 
 The splitting strategy and related options (e.g., random seed, split ratio, cold-start setting) are specified in the corresponding **`.toml` configuration file**.
 
 Run:
 
 ```bash
-python src/data_prepare.py --config configs/your_config.toml
+cd src
+python data_prepare.py --config ../configs/args.toml
+cd ..
 ```
 
 > **Important:** This step must be executed **before** running `main.py`.
@@ -293,12 +314,14 @@ python src/data_prepare.py --config configs/your_config.toml
 Typical usage:
 
 ```bash
-python src/main.py --config configs/your_config.toml
+cd src
+python main.py --config ../configs/args.toml
+cd ..
 ```
 
 Outputs (by default) are written under:
 
-* `runs/`
+* `runs/pocket_coverage_001/`
 
 This includes:
 
@@ -336,14 +359,16 @@ Once cached, conformers are reused in later epochs and future runs, resulting in
 
 ## Case Study / Visualization
 
-Case study entrypoint:
+Case study entrypoint (configure paths at the top of `src/case.py`; use a checkpoint trained with the current architecture):
 
 * `src/case.py`
 
 Example:
 
 ```bash
-python src/case.py --config configs/your_case_config.toml
+cd src
+python case.py
+cd ..
 ```
 
 Related case assets are stored under:

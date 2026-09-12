@@ -6,11 +6,11 @@ from typing import List, Set
 import pandas as pd
 from tqdm import tqdm
 
-BEST = "uniprot_best_pdb.csv"
-POCKETS_PDBe = "pdb_pockets.csv"
-NO_BINDING_LIST = "no_binding_pdbs.txt"
+BEST = "../02_uniprot/uniprot_best_pdb.csv"
+POCKETS_PDBe = "../03_pockets_pdbe/pdb_pockets.csv"
+NO_BINDING_LIST = "../03_pockets_pdbe/no_binding_pdbs.txt"
 
-P2RANK_BIN = str(Path.home() / "YOUR_PATH_LIKE_HZJ/MyProtac/p2rank_2.5.1/prank")
+P2RANK_BIN = os.environ.get("P2RANK_BIN", "prank")
 THREADS = 8
 
 STRUCT_DIR = Path("structures")

@@ -40,13 +40,7 @@ def build_pocket_mask_for_embedding(obj: Dict[str, Any], fallback_mask_str: Opti
     H = obj["residue_embedding"]
     L = int(H.shape[0])
 
-    if "pocket_indices" in obj and obj["pocket_indices"] is not None:
-        idx = obj["pocket_indices"].detach().cpu().long()
-        m = torch.zeros((L,), dtype=torch.bool)
-        idx = idx[(idx >= 0) & (idx < L)]
-        m[idx] = True
-        return m
-
+    # Current CSV masks take precedence over cached ESM pocket indices.
     if fallback_mask_str:
         m = mask_str_to_bool(fallback_mask_str)
         if m.shape[0] >= L:
@@ -54,6 +48,13 @@ def build_pocket_mask_for_embedding(obj: Dict[str, Any], fallback_mask_str: Opti
         out = torch.zeros((L,), dtype=torch.bool)
         out[: m.shape[0]] = m
         return out
+
+    if "pocket_indices" in obj and obj["pocket_indices"] is not None:
+        idx = obj["pocket_indices"].detach().cpu().long()
+        m = torch.zeros((L,), dtype=torch.bool)
+        idx = idx[(idx >= 0) & (idx < L)]
+        m[idx] = True
+        return m
 
     return torch.zeros((L,), dtype=torch.bool)
 
@@ -72,7 +73,7 @@ class ProtacDataset(Dataset):
         self.K = int(self.mol_cfg.get("K", 5))
 
         # pocket map
-        pocket_df = pd.read_csv(self.paths["pocket_csv"], low_memory=False)
+        pocket_df = pd.read_csv(self.paths["pocket_csv"], low_memory=False, dtype={"mask": str}, keep_default_na=False)
         pocket_df = pocket_df.drop_duplicates(subset=["uniprot"], keep="first")
         self.pocket_map = pocket_df.set_index("uniprot").to_dict(orient="index")
 
